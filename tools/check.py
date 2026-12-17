@@ -4,7 +4,7 @@
 Opens the built page in a headless browser at desktop and phone size and fails on: script errors, a missing file,
 sideways scrolling, a link to a missing section, an unresolved {{token}}, a control that does not answer.
 """
-import asyncio, pathlib, re, shutil, sys
+import asyncio, json, pathlib, re, shutil, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PAGE = (ROOT / "docs" / "index.html")
@@ -18,6 +18,13 @@ async def run():
     need(not re.search(r"\{\{\w+\}\}", text), "an unresolved {{token}} is left in docs/index.html")
     for name in ("privacy.html", "404.html", "favicon.svg", "favicon.png", "apple-touch-icon.png", "og.png", "robots.txt"):
         need((ROOT / "docs" / name).exists(), "docs/%s is missing" % name)
+    url = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))["url"]
+    need('<link rel="canonical" href="%s">' % url in text, "docs/index.html does not carry the address in site.json: run tools/build.py")
+    host, cname = re.sub(r"^https?://", "", url).split("/")[0], ROOT / "docs" / "CNAME"
+    if host.endswith(".github.io"):
+        need(not cname.exists(), "docs/CNAME exists although `url` in site.json is a github.io address: run tools/build.py")
+    else:
+        need(cname.exists() and cname.read_text(encoding="utf-8").strip() == host, "docs/CNAME does not name the domain in site.json (%s): run tools/build.py" % host)
     chrome = shutil.which("google-chrome") or shutil.which("chromium") or shutil.which("chromium-browser")
     args = ["--no-sandbox", "--disable-background-networking", "--no-first-run"]
     async with async_playwright() as p:

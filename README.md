@@ -1,6 +1,6 @@
 # Freequest AI website
 
-Source of the Freequest AI website. Static files, served by GitHub Pages from the `docs/` folder of the `main` branch: what is pushed to `main` is online about a minute later.
+Source of the Freequest AI website, https://www.freequest.ai/. Static files, served by GitHub Pages from the `docs/` folder of the `main` branch: what is pushed to `main` is online about a minute later.
 
 ## What is where
 
@@ -38,7 +38,9 @@ The tools need Python 3 with Playwright and a Chrome or Chromium (`pip install p
 - **Examples are labelled.** Every invented case on the page carries an "Example" tag. Keep the tag when adding one.
 - **The description** in `site.json` feeds the search description and the sharing tags.
 - **`index` in `site.json`** is `false` until the owner decides to launch: the page then tells search engines not to list it. Set it to `true` to launch; the build then also writes `sitemap.xml`.
-- **`url` and `base` in `site.json`** must match where the site is served. With a custom domain, add a `docs/CNAME` file holding the domain, set `url` to it and keep `base` at `/`.
+- **`url` and `base` in `site.json`** must match where the site is served. The build writes `docs/CNAME` from `url`: that file tells GitHub Pages which domain to serve, so the site leaves its domain if the file goes missing. `base` stays `/`.
+- **The domain's DNS records** point to GitHub Pages: four A records for `freequest.ai`, a CNAME record from `www` to `freequest-ai.github.io`, and a TXT record that proves to GitHub who owns the domain. `www.freequest.ai` is the address; `freequest.ai` redirects to it.
+- **Every change goes through a push.** Do not edit files on GitHub's web pages, and do not type the domain into the repository's Pages settings: GitHub would add a commit signed with the signed-in account's name and email, and this repository is public.
 
 ## The contact form
 

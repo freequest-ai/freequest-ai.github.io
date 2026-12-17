@@ -6,6 +6,7 @@ This is the source of the Freequest AI website. Read `README.md` first: it says 
 
 - **A push to `main` publishes.** Ask the site's owner for a go-ahead in the chat before each push, and say what changed.
 - **This repository is public.** Nothing confidential, no drafts, no keys.
+- **Every change goes through a push.** Nothing is edited on GitHub's web pages, and the domain is never typed into the repository's Pages settings: GitHub would add a commit under the signed-in account's own name and email. The domain comes from `url` in `site.json`.
 - **No person and no other company is named.** The site presents Freequest AI only: no founder, no team member, no client, no sister brand, in the pages, in this repository's files or in commit messages.
 - **No invented proof.** No customer names or logos, no testimonials, no figures of results, no certifications, no free-trial or sign-in buttons, unless the owner supplies real ones. Freequest is sold as an engagement and shown as a system: the page says which is which (see the first question of the Questions section).
 - **Examples stay labelled.** Every invented case carries an "Example" tag.

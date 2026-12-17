@@ -90,7 +90,14 @@ def main():
             '  <url><loc>%s</loc><lastmod>%s</lastmod></url>\n  <url><loc>%sprivacy.html</loc><lastmod>%s</lastmod></url>\n</urlset>\n' % (cfg["url"], day, cfg["url"], day), encoding="utf-8")
     elif (DOCS / "sitemap.xml").exists():
         (DOCS / "sitemap.xml").unlink()
-    size = (DOCS / "index.html").stat().st_size
+    # A custom domain is served only while docs/CNAME names it: the file follows `url` in site.json.
+    host = re.sub(r"^https?://", "", cfg["url"]).split("/")[0]
+    if host.endswith(".github.io"):
+        if (DOCS / "CNAME").exists():
+            (DOCS / "CNAME").unlink()
+    else:
+        (DOCS / "CNAME").write_text(host, encoding="utf-8")
+    size =(DOCS / "index.html").stat().st_size
     print("built docs/ and preview/  (index.html %d KB)" % (size // 1024))
 
 if __name__ == "__main__":
