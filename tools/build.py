@@ -15,7 +15,7 @@ def font_face(family, file, extra):
     return ('@font-face{font-family:"%s";font-style:normal;font-display:block;%s'
             'src:url(data:font/woff2;base64,%s) format("woff2")}' % (family, extra, data))
 
-FONTS = "\n".join([
+FONTS = "/* Typefaces: Instrument Sans (c) 2022 The Instrument Sans Project Authors, and Geist Mono (c) 2024 The Geist Project Authors. Both under the SIL Open Font License 1.1, https://openfontlicense.org */\n" + "\n".join([
     font_face("Instrument Sans", "InstrumentSans-latin.woff2", "font-weight:400 700;font-stretch:75% 100%;"),
     font_face("Geist Mono", "GeistMono-latin.woff2", "font-weight:100 900;"),
 ])
