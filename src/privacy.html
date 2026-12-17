@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy | {{brandFull}}</title>
+<meta name="description" content="What the {{brandFull}} website does with your information.">
+<!--@HEAD_PREVIEW-->
+<!--@HEAD_SEO-->
+<meta name="theme-color" content="#070A09">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+/*@STYLE*/
+.doc{padding:clamp(40px,7vw,96px) 0 clamp(56px,8vw,112px)}
+.doc__in{max-width:44em}
+.doc h1{font-weight:600;font-size:clamp(2.4rem,5vw,3.7rem);line-height:1;font-stretch:79%;letter-spacing:-.016em}
+.doc h2{margin-top:2.2em;font-size:1.3rem;font-weight:600;line-height:1.25}
+.doc p{margin-top:.8em;color:var(--mute)}
+.doc a{color:var(--bone);text-underline-offset:4px}
+.doc .lede{margin-top:1.2em}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="brand" href="./" aria-label="{{brandFull}}, home">
+      <svg class="brand__mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.7" transform="rotate(-18 16 16)"><ellipse cx="16" cy="16" rx="13.6" ry="12.4"/><ellipse cx="17.3" cy="15.2" rx="8.7" ry="7.6"/><ellipse cx="18.5" cy="14.5" rx="4.1" ry="3.3"/></g><circle cx="18.2" cy="13.7" r="1.6" fill="currentColor"/></svg>
+      <span class="brand__name">{{brand}}<span class="brand__ai">AI</span></span>
+    </a>
+    <a class="btn btn--line" style="margin-left:auto" href="./">Back to the site</a>
+  </div>
+</header>
+<main id="main" class="doc">
+  <div class="wrap">
+    <div class="doc__in">
+      <h1>Privacy</h1>
+      <p class="lede">This page says what the {{brandFull}} website does with your information. The short version: the site itself collects nothing about you.</p>
+
+      <h2>Who we are</h2>
+      <p>{{brandFull}} is a brand of {{legal}}. You can reach us at <a href="mailto:{{email}}">{{email}}</a>.</p>
+
+      <h2>What this site collects</h2>
+      <p>The site sets no cookies and runs no analytics or advertising trackers. Its fonts and scripts are part of the page, so opening it does not call any other company&rsquo;s servers.</p>
+
+      <h2>The contact form</h2>
+      <p>The form does not send anything from this page. It prepares a message that you send from your own mail app. When you email us, we receive your message and the details you chose to write, and we use them only to reply to you.</p>
+
+      <h2>Hosting</h2>
+      <p>The site is hosted on GitHub Pages. GitHub, as the host, logs technical data such as visitors&rsquo; IP addresses for security purposes.</p>
+
+      <h2>Your requests</h2>
+      <p>To ask what we hold about you, or to have it corrected or deleted, write to <a href="mailto:{{email}}">{{email}}</a>.</p>
+
+      <p style="margin-top:2.4em;font-size:.92rem;color:var(--faint)">Last updated: December 17, {{year}}.</p>
+    </div>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <p class="foot__legal">{{brandFull}} is a brand of {{legal}}. &copy; {{year}} {{brandFull}}.</p>
+    <nav class="foot__nav" aria-label="Site"><a href="./">Home</a></nav>
+  </div>
+</footer>
+</body>
+</html>

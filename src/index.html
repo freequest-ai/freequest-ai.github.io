@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<!--@HEAD_PREVIEW-->
+<meta name="description" content="{{description}}">
+<!--@HEAD_SEO-->
+<meta name="theme-color" content="#070A09">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+/*@STYLE*/
+</style>
+<noscript><style>.lp[hidden],.run[hidden]{display:grid!important}.run[hidden]{display:block!important}.layers__tabs,.runs__tabs,.chips,.pause,.ex__act,.map__more{display:none!important}.layers__panels{display:grid;gap:12px}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top" id="top">
+  <div class="wrap top__in">
+    <a class="brand" href="#top" aria-label="{{brandFull}}, back to top">
+      <svg class="brand__mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.7" transform="rotate(-18 16 16)"><ellipse cx="16" cy="16" rx="13.6" ry="12.4"/><ellipse cx="17.3" cy="15.2" rx="8.7" ry="7.6"/><ellipse cx="18.5" cy="14.5" rx="4.1" ry="3.3"/></g><circle cx="18.2" cy="13.7" r="1.6" fill="currentColor"/></svg>
+      <span class="brand__name">{{brand}}<span class="brand__ai">AI</span></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <a href="#brain">The brain</a>
+      <a href="#work">At work</a>
+      <a href="#method">Method</a>
+      <a href="#enablement">Enablement</a>
+      <a href="#ownership">Ownership</a>
+      <a href="#questions">Questions</a>
+      <a class="nav__cta" href="#contact">Talk to us</a>
+    </nav>
+    <a class="btn btn--solid top__cta" href="#contact">Talk to us</a>
+    <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ===================== Hero ===================== -->
+<section class="hero" aria-labelledby="h-hero">
+  <div class="wrap hero__in">
+    <div class="hero__text">
+      <h1 class="d1" id="h-hero">The AI brain of&nbsp;your company.</h1>
+      <p class="lede">{{brand}} builds one living brain from what your company knows. Rules, records and expert know-how, connected to the systems you already run. Your teams ask it. Your AI agents work from it. Your experts sign off.</p>
+      <div class="hero__cta">
+        <a class="btn btn--solid btn--lg" href="#contact">Talk to us</a>
+        <a class="btn btn--line btn--lg" href="#work">See the brain at work</a>
+      </div>
+      <p class="hero__note">Any industry. Any company size. One process to start.</p>
+    </div>
+
+    <figure class="map" id="map" aria-labelledby="map-title">
+      <div class="map__head">
+        <p><span id="map-title">A company, mapped</span><span class="tag">Example</span></p>
+        <ul class="legend" aria-label="How to read the map">
+          <li><i class="sy sy--brain" aria-hidden="true"></i>The brain</li>
+          <li><i class="sy sy--sys" aria-hidden="true"></i>System</li>
+          <li><i class="sy sy--agent" aria-hidden="true"></i>AI agent</li>
+          <li><i class="sy sy--person" aria-hidden="true"></i>Person</li>
+          <li><i class="sy sy--route" aria-hidden="true"></i>Connector</li>
+        </ul>
+      </div>
+      <div class="map__stage" id="map-stage">
+        <canvas class="map__canvas" id="map-canvas" aria-hidden="true"></canvas>
+        <ul class="map__places" id="map-places" aria-label="What is on the map">
+          <li class="pl pl--sys" data-id="hr" data-la="s"><b>HR</b></li>
+          <li class="pl pl--sys" data-id="erp" data-la="n"><b>ERP</b></li>
+          <li class="pl pl--sys" data-id="crm" data-la="n"><b>CRM</b></li>
+          <li class="pl pl--sys" data-id="docs" data-la="s"><b>Documents</b></li>
+          <li class="pl pl--sys" data-id="fin" data-la="s"><b>Finance</b></li>
+          <li class="pl pl--sys" data-id="desk" data-la="n"><b>Support desk</b></li>
+          <li class="pl pl--brain" data-id="brain" data-la="n"><b>The brain</b></li>
+          <li class="pl pl--agent" data-id="agents" data-la="s"><b>AI agents</b></li>
+          <li class="pl pl--person" data-id="teams" data-la="n"><b>Your teams</b></li>
+          <li class="pl pl--person" data-id="lead" data-la="s"><b>Leadership</b></li>
+        </ul>
+      </div>
+      <figcaption class="map__panel">
+        <div class="map__bar">
+          <div class="chips" id="map-chips" role="group" aria-label="Choose an example">
+            <button type="button" class="chip" data-run="sales" aria-pressed="true">Sales</button>
+            <button type="button" class="chip" data-run="ops" aria-pressed="false">Operations</button>
+            <button type="button" class="chip" data-run="fin" aria-pressed="false">Finance</button>
+            <button type="button" class="chip" data-run="people" aria-pressed="false">People</button>
+            <button type="button" class="chip" data-run="support" aria-pressed="false">Support</button>
+            <button type="button" class="chip" data-run="lead" aria-pressed="false">Leadership</button>
+          </div>
+          <button type="button" class="pause" id="map-pause" aria-pressed="false">Pause</button>
+        </div>
+        <ol class="steps" id="map-steps">
+          <li class="is-on"><i class="sy sy--sys" aria-hidden="true"></i><span>The brain reads the CRM, the ERP and last year&rsquo;s agreement.</span></li>
+          <li><i class="sy sy--agent" aria-hidden="true"></i><span>An agent drafts the renewal quote and flags one exception.</span></li>
+          <li><i class="sy sy--person" aria-hidden="true"></i><span>The account manager reviews it. The sales director approves the exception.</span></li>
+          <li><i class="sy sy--sys" aria-hidden="true"></i><span>The quote is saved to the CRM.</span></li>
+        </ol>
+        <p class="map__more"><a href="#work" id="map-more" data-run="sales">See this example step by step</a></p>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ===================== Why ===================== -->
+<section class="sheet" id="why" aria-labelledby="h-why">
+  <div class="wrap">
+    <h2 class="d2 d2--wide" id="h-why">Every company can rent the same AI models. Only yours knows how your company works.</h2>
+    <ul class="why">
+      <li>
+        <h3>Models know the world</h3>
+        <p>They do not know your price exceptions, your approval rules, or why the last project slipped.</p>
+      </li>
+      <li>
+        <h3>Your knowledge is scattered</h3>
+        <p>It sits in your ERP, your CRM, shared drives, inboxes and a few people&rsquo;s heads.</p>
+      </li>
+      <li>
+        <h3>So pilots stall</h3>
+        <p>Agents answer from general knowledge, people stop trusting them, and the work goes back to being done by hand.</p>
+      </li>
+    </ul>
+    <p class="turn">A company brain fixes the cause. It gives every person and every agent the same checked knowledge of how your company works.</p>
+  </div>
+</section>
+
+<!-- ===================== The brain ===================== -->
+<section class="sheet sheet--plate" id="brain" aria-labelledby="h-brain">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="d2" id="h-brain">One brain, four layers.</h2>
+      <p class="head__lede">Each layer is something concrete that {{brand}} builds with your teams and installs in your environment.</p>
+    </div>
+
+    <div class="layers" id="layers">
+      <div class="layers__tabs" role="tablist" aria-label="The four layers" aria-orientation="vertical">
+        <button type="button" role="tab" class="lt" id="lt-memory" aria-controls="lp-memory" aria-selected="true"><span class="lt__n">Memory</span><span class="lt__d">What your company knows</span></button>
+        <button type="button" role="tab" class="lt" id="lt-skills" aria-controls="lp-skills" aria-selected="false" tabindex="-1"><span class="lt__n">Skills</span><span class="lt__d">How your work gets done</span></button>
+        <button type="button" role="tab" class="lt" id="lt-connectors" aria-controls="lp-connectors" aria-selected="false" tabindex="-1"><span class="lt__n">Connectors</span><span class="lt__d">Where your work lives</span></button>
+        <button type="button" role="tab" class="lt" id="lt-control" aria-controls="lp-control" aria-selected="false" tabindex="-1"><span class="lt__n">Control</span><span class="lt__d">Who decides</span></button>
+      </div>
+
+      <div class="layers__panels">
+        <article class="lp" id="lp-memory" role="tabpanel" aria-labelledby="lt-memory">
+          <div class="lp__text">
+            <h3>Memory <span>What your company knows</span></h3>
+            <p>Business rules, past cases, decisions and the know-how of your best experts, written down once. Every entry has an owner, a review date and access rights, so people and agents can rely on it.</p>
+            <h4>What goes in</h4>
+            <ul class="tick"><li>Rules and policies</li><li>Past cases and decisions</li><li>Expert know-how, captured in interviews</li><li>Terms and definitions</li></ul>
+          </div>
+          <div class="ex" aria-label="Example of a memory entry">
+            <p class="tag ex__tag">Example entry</p>
+            <p class="ex__kind">Rule, Sales</p>
+            <p class="ex__main">Renewal discounts above 12% need the sales director&rsquo;s approval.</p>
+            <dl class="ex__meta">
+              <div><dt>Owner</dt><dd>Head of sales operations</dd></div>
+              <div><dt>Next review</dt><dd>March 2027</dd></div>
+              <div><dt>Visible to</dt><dd>Sales, Finance, quoting agents</dd></div>
+              <div><dt>Source</dt><dd>Pricing policy, section 2.3</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="lp" id="lp-skills" role="tabpanel" aria-labelledby="lt-skills" hidden>
+          <div class="lp__text">
+            <h3>Skills <span>How your work gets done</span></h3>
+            <p>Your operating procedures, written so that AI agents can run them step by step: prepare a quote, close the month, onboard a new hire, answer a ticket. A skill says what to read, what to produce and who signs.</p>
+            <h4>How skills are made</h4>
+            <ul class="tick"><li>One skill for each recurring job</li><li>Written with the people who do the job</li><li>Tested on past cases before use</li></ul>
+          </div>
+          <div class="ex ex--code" aria-label="Example of a skill file">
+            <p class="tag ex__tag">Example skill</p>
+<pre class="code"><code><b>skill</b>: quote-renewal
+<b>owner</b>: sales-operations
+<b>reads</b>:
+  - crm.account
+  - crm.contract
+  - erp.price-list
+  - memory.discount-rules
+<b>produces</b>:
+  - draft quote
+  - list of exceptions
+<b>approval</b>:
+  - account manager, always
+  - sales director, above the rule
+<b>writes</b>: crm.quote, after approval</code></pre>
+          </div>
+        </article>
+
+        <article class="lp" id="lp-connectors" role="tabpanel" aria-labelledby="lt-connectors" hidden>
+          <div class="lp__text">
+            <h3>Connectors <span>Where your work lives</span></h3>
+            <p>Live links to the systems you already run. We use standard connectors where they exist, on the open Model Context Protocol, and build the ones that are missing. Nothing is migrated or replaced.</p>
+            <h4>Typical systems</h4>
+            <ul class="tick"><li>ERP and finance</li><li>CRM and support desk</li><li>HR system</li><li>Documents and shared drives</li><li>Data warehouse</li></ul>
+          </div>
+          <div class="ex" aria-label="Example of a connector list">
+            <p class="tag ex__tag">Example set</p>
+            <table class="conn">
+              <thead><tr><th scope="col">System</th><th scope="col">The brain can</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">ERP</th><td>Read. Write after approval.</td></tr>
+                <tr><th scope="row">CRM</th><td>Read. Write after approval.</td></tr>
+                <tr><th scope="row">Documents</th><td>Read.</td></tr>
+                <tr><th scope="row">Finance</th><td>Read.</td></tr>
+                <tr><th scope="row">HR</th><td>Read. Write after approval.</td></tr>
+                <tr><th scope="row">Support desk</th><td>Read. Draft replies.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="lp" id="lp-control" role="tabpanel" aria-labelledby="lt-control" hidden>
+          <div class="lp__text">
+            <h3>Control <span>Who decides</span></h3>
+            <p>Access by role, for people and for agents. A person approves before anything is written to a system or sent to a customer. Every answer cites its sources, every action is logged, and the gains are reviewed with your leadership each month.</p>
+            <h4>What it sets</h4>
+            <ul class="tick"><li>Roles and access rights</li><li>An approval step for every write</li><li>A log of every action</li><li>A monthly review of the gains</li></ul>
+          </div>
+          <div class="ex ex--approve" id="approve" aria-label="Example of an approval request">
+            <p class="tag ex__tag">Example request, try it</p>
+            <p class="ex__kind"><i class="sy sy--agent" aria-hidden="true"></i>Planning agent, skill order-delay</p>
+            <p class="ex__main">Move the delivery date of order 4471 from December 12 to December 18 in the ERP.</p>
+            <dl class="ex__meta">
+              <div><dt>Why</dt><dd>The supplier part arrives December 15. Three sources attached.</dd></div>
+              <div><dt>Approver</dt><dd><i class="sy sy--person" aria-hidden="true"></i>Operations lead</dd></div>
+            </dl>
+            <div class="ex__act">
+              <button type="button" class="btn btn--person" data-act="approve">Approve</button>
+              <button type="button" class="btn btn--line" data-act="back">Send back</button>
+              <button type="button" class="btn btn--text" data-act="reset" hidden>Start over</button>
+            </div>
+            <p class="ex__state" id="approve-state" role="status">Waiting for a person. Nothing has been written.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <ul class="spec" aria-label="How the brain is built">
+      <li><h3>Open connectors</h3><p>Connectors follow the Model Context Protocol, an open standard, so they are not tied to one assistant.</p></li>
+      <li><h3>Your choice of models</h3><p>The brain is not tied to one AI vendor. You can change models as they improve.</p></li>
+      <li><h3>Readable by your experts</h3><p>Every rule and every skill is written in plain language, so the people who own it can check it.</p></li>
+      <li><h3>In your environment</h3><p>Installed in the tools and the cloud you have approved.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== At work ===================== -->
+<section class="sheet" id="work" aria-labelledby="h-work">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="d2" id="h-work">One brain, working in every function.</h2>
+      <p class="head__lede">Six examples of the same loop. Someone asks, the brain reads, an agent does the work, a person signs.</p>
+    </div>
+
+    <div class="runs" id="runs">
+      <div class="runs__tabs" role="tablist" aria-label="Examples by function">
+        <button type="button" role="tab" class="rt" id="rt-sales" aria-controls="rp-sales" aria-selected="true">Sales</button>
+        <button type="button" role="tab" class="rt" id="rt-ops" aria-controls="rp-ops" aria-selected="false" tabindex="-1">Operations</button>
+        <button type="button" role="tab" class="rt" id="rt-fin" aria-controls="rp-fin" aria-selected="false" tabindex="-1">Finance</button>
+        <button type="button" role="tab" class="rt" id="rt-people" aria-controls="rp-people" aria-selected="false" tabindex="-1">People</button>
+        <button type="button" role="tab" class="rt" id="rt-support" aria-controls="rp-support" aria-selected="false" tabindex="-1">Support</button>
+        <button type="button" role="tab" class="rt" id="rt-lead" aria-controls="rp-lead" aria-selected="false" tabindex="-1">Leadership</button>
+      </div>
+
+      <!-- Sales -->
+      <article class="run" id="rp-sales" role="tabpanel" aria-labelledby="rt-sales">
+        <p class="tag run__tag">Example run</p>
+        <ol class="trace">
+          <li class="tr tr--person">
+            <p class="tr__who">Account manager asks</p>
+            <p class="tr__ask">Prepare the renewal quote for our largest packaging customer. Keep the terms we negotiated last year.</p>
+          </li>
+          <li class="tr tr--sys">
+            <p class="tr__who">The brain reads</p>
+            <ul class="src"><li>crm.account</li><li>crm.contract</li><li>erp.price-list</li><li>erp.orders</li><li>memory.discount-rules</li><li>documents.agreement-2025</li></ul>
+          </li>
+          <li class="tr tr--agent">
+            <p class="tr__who">An agent runs <code>quote-renewal</code></p>
+            <ul class="out"><li>Draft quote, 14 lines, with last year&rsquo;s terms carried over.</li><li>One exception flagged: the 15% volume discount is above the 12% rule.</li></ul>
+          </li>
+          <li class="tr tr--person">
+            <p class="tr__who">People sign</p>
+            <p class="tr__sign">The account manager reviews the draft. The sales director approves the exception. The quote is saved to the CRM only after both.</p>
+          </li>
+        </ol>
+      </article>
+
+      <!-- Operations -->
+      <article class="run" id="rp-ops" role="tabpanel" aria-labelledby="rt-ops" hidden>
+        <p class="tag run__tag">Example run</p>
+        <ol class="trace">
+          <li class="tr tr--person">
+            <p class="tr__who">Customer service lead asks</p>
+            <p class="tr__ask">Order 4471 is late. Why, and what can we offer the customer?</p>
+          </li>
+          <li class="tr tr--sys">
+            <p class="tr__who">The brain reads</p>
+            <ul class="src"><li>erp.order-4471</li><li>erp.routing</li><li>erp.stock</li><li>documents.supplier-messages</li><li>memory.key-account-priorities</li></ul>
+          </li>
+          <li class="tr tr--agent">
+            <p class="tr__who">An agent runs <code>order-delay</code></p>
+            <ul class="out"><li>Cause: one supplier part, now confirmed for December 15.</li><li>Two options: a split delivery on December 12, or a full delivery on December 18.</li></ul>
+          </li>
+          <li class="tr tr--person">
+            <p class="tr__who">A person signs</p>
+            <p class="tr__sign">The operations lead picks an option. The agent then updates the ERP and drafts the message to the customer.</p>
+          </li>
+        </ol>
+      </article>
+
+      <!-- Finance -->
+      <article class="run" id="rp-fin" role="tabpanel" aria-labelledby="rt-fin" hidden>
+        <p class="tag run__tag">Example run</p>
+        <ol class="trace">
+          <li class="tr tr--person">
+            <p class="tr__who">Controller asks</p>
+            <p class="tr__ask">Explain the variance in logistics costs for November.</p>
+          </li>
+          <li class="tr tr--sys">
+            <p class="tr__who">The brain reads</p>
+            <ul class="src"><li>finance.ledger</li><li>documents.carrier-contracts</li><li>finance.last-12-closings</li><li>memory.allocation-rules</li></ul>
+          </li>
+          <li class="tr tr--agent">
+            <p class="tr__who">An agent runs <code>close-variance</code></p>
+            <ul class="out"><li>Three drivers, each with the entries behind it.</li><li>A draft commentary for the monthly report.</li></ul>
+          </li>
+          <li class="tr tr--person">
+            <p class="tr__who">A person signs</p>
+            <p class="tr__sign">The controller edits and signs the commentary. The agent posts nothing to the ledger.</p>
+          </li>
+        </ol>
+      </article>
+
+      <!-- People -->
+      <article class="run" id="rp-people" role="tabpanel" aria-labelledby="rt-people" hidden>
+        <p class="tag run__tag">Example run</p>
+        <ol class="trace">
+          <li class="tr tr--person">
+            <p class="tr__who">Team manager asks</p>
+            <p class="tr__ask">A field technician starts on Monday. Prepare her first two weeks.</p>
+          </li>
+          <li class="tr tr--sys">
+            <p class="tr__who">The brain reads</p>
+            <ul class="src"><li>hr.role</li><li>hr.contract</li><li>memory.safety-training-rules</li><li>memory.access-policy</li><li>documents.team-calendar</li></ul>
+          </li>
+          <li class="tr tr--agent">
+            <p class="tr__who">An agent runs <code>onboarding-plan</code></p>
+            <ul class="out"><li>A day-by-day plan for the first two weeks.</li><li>The trainings to book and the accounts to open.</li></ul>
+          </li>
+          <li class="tr tr--person">
+            <p class="tr__who">People sign</p>
+            <p class="tr__sign">The manager confirms the plan. HR approves the access requests before any account is opened.</p>
+          </li>
+        </ol>
+      </article>
+
+      <!-- Support -->
+      <article class="run" id="rp-support" role="tabpanel" aria-labelledby="rt-support" hidden>
+        <p class="tag run__tag">Example run</p>
+        <ol class="trace">
+          <li class="tr tr--person">
+            <p class="tr__who">Support agent asks</p>
+            <p class="tr__ask">The customer gets error E-214 after the last update. What do we tell them?</p>
+          </li>
+          <li class="tr tr--sys">
+            <p class="tr__who">The brain reads</p>
+            <ul class="src"><li>desk.ticket-history</li><li>documents.product-guide</li><li>documents.release-notes</li><li>memory.known-issues</li></ul>
+          </li>
+          <li class="tr tr--agent">
+            <p class="tr__who">An agent runs <code>ticket-resolve</code></p>
+            <ul class="out"><li>A draft reply with the fix, in the customer&rsquo;s language.</li><li>Two similar past tickets, linked.</li></ul>
+          </li>
+          <li class="tr tr--person">
+            <p class="tr__who">A person signs</p>
+            <p class="tr__sign">The support agent checks the reply and sends it. If the fix is new, a memory entry is proposed for an expert to validate.</p>
+          </li>
+        </ol>
+      </article>
+
+      <!-- Leadership -->
+      <article class="run" id="rp-lead" role="tabpanel" aria-labelledby="rt-lead" hidden>
+        <p class="tag run__tag">Example run</p>
+        <ol class="trace">
+          <li class="tr tr--person">
+            <p class="tr__who">Chief operating officer asks</p>
+            <p class="tr__ask">What changed this week that needs a decision from me?</p>
+          </li>
+          <li class="tr tr--sys">
+            <p class="tr__who">The brain reads</p>
+            <ul class="src"><li>control.open-approvals</li><li>control.exceptions</li><li>control.monthly-gains</li><li>memory.leadership-thresholds</li></ul>
+          </li>
+          <li class="tr tr--agent">
+            <p class="tr__who">An agent runs <code>weekly-brief</code></p>
+            <ul class="out"><li>Three points to decide, each with its sources.</li><li>What agents did this week, and what people sent back.</li></ul>
+          </li>
+          <li class="tr tr--person">
+            <p class="tr__who">A person decides</p>
+            <p class="tr__sign">You decide. When a decision sets a rule, the brain records it in memory with you as its owner.</p>
+          </li>
+        </ol>
+      </article>
+    </div>
+
+    <div class="loop">
+      <p class="loop__say">AI produces. Your experts sign.</p>
+      <ol class="loop__steps" aria-label="The five moves of every run">
+        <li class="lo lo--person"><b>Frame</b><span>Person</span></li>
+        <li class="lo lo--agent"><b>Produce</b><span>Agent</span></li>
+        <li class="lo lo--person"><b>Review</b><span>Person</span></li>
+        <li class="lo lo--agent"><b>Correct</b><span>Agent</span></li>
+        <li class="lo lo--person"><b>Sign</b><span>Person</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Method ===================== -->
+<section class="sheet sheet--paper" id="method" aria-labelledby="h-method">
+  <canvas class="paper__canvas" id="paper-canvas" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="head">
+      <h2 class="d2" id="h-method">Four steps, from one process to a company that runs on its brain.</h2>
+      <p class="head__lede">{{brand}} recommends, you decide. The first three steps install the brain at a fixed price. The fourth keeps it alive on a monthly subscription.</p>
+    </div>
+
+    <ol class="route">
+      <li class="wp">
+        <p class="wp__n" aria-hidden="true">1</p>
+        <h3>Map</h3>
+        <dl>
+          <div><dt>You get</dt><dd>One process mapped with AI agents: where the time goes, what repeats, where the knowledge sits. Costed options and a recommendation.</dd></div>
+          <div class="wp__you"><dt>You decide</dt><dd>Go, or stop here.</dd></div>
+        </dl>
+        <p class="wp__price">Fixed price, agreed before we start.</p>
+      </li>
+      <li class="wp">
+        <p class="wp__n" aria-hidden="true">2</p>
+        <h3>Build and prove</h3>
+        <dl>
+          <div><dt>You get</dt><dd>That process running on the brain, on real cases, with the gain measured.</dd></div>
+          <div class="wp__you"><dt>You decide</dt><dd>Deploy, or stop.</dd></div>
+        </dl>
+        <p class="wp__price">Fixed price, set at the end of the mapping.</p>
+      </li>
+      <li class="wp">
+        <p class="wp__n" aria-hidden="true">3</p>
+        <h3>Deploy</h3>
+        <dl>
+          <div><dt>You get</dt><dd>A roll-out in waves, with the connectors, the training of your team leads and the guardrails.</dd></div>
+          <div class="wp__you"><dt>You decide</dt><dd>After each wave: extend, or hold.</dd></div>
+        </dl>
+        <p class="wp__price">Fixed price per wave.</p>
+      </li>
+      <li class="wp wp--loop">
+        <p class="wp__n" aria-hidden="true">4</p>
+        <h3>Operate <span>every month</span></h3>
+        <dl>
+          <div><dt>You get</dt><dd>Your brain and your agents kept current and extended each month: new AI models, new skills, new functions, and a senior advisor alongside your leadership.</dd></div>
+          <div class="wp__you"><dt>You decide</dt><dd>You renew while the gain is there.</dd></div>
+        </dl>
+        <p class="wp__price">Monthly subscription, connectors included.</p>
+      </li>
+    </ol>
+
+    <div class="start">
+      <p>Start with one process, on the systems you already have. You only commit to the step in progress.</p>
+      <a class="btn btn--ink" href="#contact">Talk to us</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Enablement ===================== -->
+<section class="sheet" id="enablement" aria-labelledby="h-enablement">
+  <div class="wrap split">
+    <div class="split__head">
+      <h2 class="d2" id="h-enablement">The brain is the system. Enablement is how your company learns to run on it.</h2>
+      <p class="head__lede">Technology is the smaller half of an AI transformation. A {{brand}} team works with your leadership on the rest.</p>
+    </div>
+    <ul class="rows">
+      <li>
+        <h3>AI strategy and roadmap</h3>
+        <p>Where AI pays in your company and in what order, with costed options your leadership can decide on.</p>
+      </li>
+      <li>
+        <h3>Technology choices</h3>
+        <p>Models, assistants and tools compared on your own cases. We take no commission from any vendor.</p>
+      </li>
+      <li>
+        <h3>Governance and measurement</h3>
+        <p>Who owns what, which guardrails apply, and a dashboard that shows the gain measured each month.</p>
+      </li>
+      <li>
+        <h3>Change and adoption</h3>
+        <p>Roles redesigned with the people who hold them, training, and a lead in each team, so that what is built gets used.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== Ownership ===================== -->
+<section class="sheet sheet--plate" id="ownership" aria-labelledby="h-ownership">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="d2" id="h-ownership">Your brain stays yours.</h2>
+      <p class="head__lede">Who owns what is written into the contract before any work starts.</p>
+    </div>
+    <dl class="own">
+      <div class="own__you">
+        <dt>Yours</dt>
+        <dd>Your data, your rules, your skills and your brain.</dd>
+      </div>
+      <div>
+        <dt>{{brand}}&rsquo;s</dt>
+        <dd>The kit: connectors, agent templates and method. Included in the subscription.</dd>
+      </div>
+      <div>
+        <dt>Your vendors&rsquo;</dt>
+        <dd>The software you already use. {{brand}} takes no commission on it.</dd>
+      </div>
+    </dl>
+    <ul class="guard">
+      <li><h3>Read first</h3><p>Agents read your systems. A person approves before anything is written or sent.</p></li>
+      <li><h3>Access by role</h3><p>People and agents see only what their role allows.</p></li>
+      <li><h3>Everything traced</h3><p>Each answer cites its sources and each action is logged.</p></li>
+      <li><h3>Your data stays put</h3><p>It stays in the tools you have approved and is not used to train AI models.</p></li>
+      <li><h3>Free to leave</h3><p>If you stop, your data, your rules and your brain stay with you.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== Questions ===================== -->
+<section class="sheet" id="questions" aria-labelledby="h-questions">
+  <div class="wrap split split--faq">
+    <div class="split__head">
+      <h2 class="d2" id="h-questions">Questions leaders ask.</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Is {{brand}} a product or a service?</summary>
+        <p>Both, and we say which is which. The brain is a system installed in your environment, built with our kit of connectors, agent templates and methods. A {{brand}} team installs it, proves it on a real process and operates it with you. There are no licenses to buy from us and nothing to install by yourself.</p>
+      </details>
+      <details>
+        <summary>Do we need to replace our software?</summary>
+        <p>No. We start with one process, on the systems you already have. Agents connect to your ERP, your CRM and your tools through connectors. We use standard ones where they exist and build the others.</p>
+      </details>
+      <details>
+        <summary>Which AI models does the brain use?</summary>
+        <p>The ones that fit your cases and your policies. The brain is not tied to a vendor, so you can change models as they improve without rebuilding your knowledge.</p>
+      </details>
+      <details>
+        <summary>Can agents write into our systems?</summary>
+        <p>They read first. Any write to a system, and anything sent to a customer, goes through a person&rsquo;s approval.</p>
+      </details>
+      <details>
+        <summary>Will this replace our people?</summary>
+        <p>It changes what they spend their time on. Agents produce a first version with its sources. Your experts review it, correct it and sign it, and they keep the decisions that carry risk.</p>
+      </details>
+      <details>
+        <summary>How is this different from enterprise search, or a chatbot on our documents?</summary>
+        <p>Search finds documents and leaves the work to you. The brain holds checked rules and skills, each with an owner and a review date, and agents use them to do the work inside your systems, under your approval.</p>
+      </details>
+      <details>
+        <summary>What happens if we stop?</summary>
+        <p>Your data, your rules and your brain stay with you. The {{brand}} kit, meaning the connectors and the agent templates, is tied to the subscription.</p>
+      </details>
+      <details>
+        <summary>What does it cost?</summary>
+        <p>Each step has a fixed price, agreed before it starts. Operate is a monthly subscription, renewed while the gain is there. The price depends on the process, so we do not publish a price list.</p>
+      </details>
+      <details>
+        <summary>Where does our data go?</summary>
+        <p>It stays in the tools you have approved, and it is not used to train AI models.</p>
+      </details>
+      <details>
+        <summary>Where do we start?</summary>
+        <p>With a conversation about one real case: a customer file, a monthly close, a process that keeps getting stuck. We define the approach together, then propose a mapping at a fixed price.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Contact ===================== -->
+<section class="sheet sheet--contact" id="contact" aria-labelledby="h-contact">
+  <canvas class="contact__canvas" id="contact-canvas" aria-hidden="true"></canvas>
+  <div class="wrap split split--contact">
+    <div class="split__head">
+      <h2 class="d2" id="h-contact">Start with one process.</h2>
+      <p class="head__lede">Tell us about a process that costs your teams too much time. A conversation about one real case is the first step.</p>
+      <p class="mail">Or write to us directly:<br><a href="mailto:{{email}}">{{email}}</a></p>
+    </div>
+
+    <form class="form" id="request" novalidate>
+      <div class="f f--wide">
+        <label for="f-case">The process you have in mind</label>
+        <textarea id="f-case" name="case" rows="4" required aria-describedby="f-case-e"></textarea>
+        <p class="f__e" id="f-case-e" hidden>Tell us about the process in a sentence or two.</p>
+      </div>
+      <div class="f">
+        <label for="f-company">Company</label>
+        <input id="f-company" name="company" type="text" autocomplete="organization" required aria-describedby="f-company-e">
+        <p class="f__e" id="f-company-e" hidden>Enter your company&rsquo;s name.</p>
+      </div>
+      <div class="f">
+        <label for="f-size">Company size</label>
+        <select id="f-size" name="size">
+          <option value="">Choose a range</option>
+          <option>1 to 50 people</option>
+          <option>51 to 250 people</option>
+          <option>251 to 1,000 people</option>
+          <option>1,001 to 5,000 people</option>
+          <option>More than 5,000 people</option>
+        </select>
+      </div>
+      <div class="f">
+        <label for="f-name">Your name</label>
+        <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-e">
+        <p class="f__e" id="f-name-e" hidden>Enter your name.</p>
+      </div>
+      <div class="f">
+        <label for="f-email">Work email</label>
+        <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-e">
+        <p class="f__e" id="f-email-e" hidden>Enter an email address we can reply to.</p>
+      </div>
+      <div class="f f--wide f--act">
+        <button class="btn btn--solid btn--lg" type="submit">Prepare my email</button>
+        <p class="f__note">This prepares a message for you to send from your own mail app. Nothing is sent from this page.</p>
+      </div>
+      <div class="ready" id="ready" hidden>
+        <h3 tabindex="-1" id="ready-title">Your message is ready.</h3>
+        <p>Send it to <b>{{email}}</b> from your mail app.</p>
+        <pre class="ready__text" id="ready-text"></pre>
+        <div class="ready__act">
+          <a class="btn btn--solid" id="ready-open" href="mailto:{{email}}">Open in my mail app</a>
+          <button class="btn btn--line" id="ready-copy" type="button">Copy the message</button>
+          <button class="btn btn--text" id="ready-edit" type="button">Edit my answers</button>
+        </div>
+        <p class="ready__state" id="ready-state" role="status"></p>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <a class="brand" href="#top" aria-label="{{brandFull}}, back to top">
+      <svg class="brand__mark" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.7" transform="rotate(-18 16 16)"><ellipse cx="16" cy="16" rx="13.6" ry="12.4"/><ellipse cx="17.3" cy="15.2" rx="8.7" ry="7.6"/><ellipse cx="18.5" cy="14.5" rx="4.1" ry="3.3"/></g><circle cx="18.2" cy="13.7" r="1.6" fill="currentColor"/></svg>
+      <span class="brand__name">{{brand}}<span class="brand__ai">AI</span></span>
+    </a>
+    <p class="foot__legal">{{brandFull}} is a brand of {{legal}}. &copy; {{year}} {{brandFull}}.</p>
+    <nav class="foot__nav" aria-label="Legal">
+      <a href="privacy.html">Privacy</a>
+      <a href="mailto:{{email}}">{{email}}</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+/*@SCRIPT*/
+</script>
+<!--@BODY_PREVIEW-->
+</body>
+</html>
