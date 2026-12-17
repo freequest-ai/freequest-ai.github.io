@@ -1,0 +1,155 @@
+<!--{"path": "/platform/control/", "title": "Control: who decides", "crumb": "Control", "crumbs": [["Platform", "/platform/"]], "section": "platform", "card": "Control", "summary": "Roles, approvals, a log of every action, and a monthly review of the gains.", "description": "The control layer of the Freequest AI brain: access by role for people and agents, an approval before anything is written or sent, a log of every action and a monthly review of the gains."}-->
+<section class="ph" aria-labelledby="h1">
+  <div class="wrap ph__in">
+    <div class="ph__text">
+      <!--@crumbs-->
+      <h1 class="d1 d1--page" id="h1">Control: people decide, and every action leaves a trace.</h1>
+      <p class="lede">Access by role, for people and for agents. A person approves before anything is written to a system or sent to a customer. Every answer cites its sources, every action is logged, and the gains are reviewed with your leadership each month.</p>
+      <div class="ph__cta"><a class="btn btn--solid btn--lg" href="/contact/">Talk to us</a><a class="btn btn--line btn--lg" href="#try">Try an approval</a></div>
+    </div>
+    <figure class="ph__fig" aria-hidden="true"><canvas class="scene" data-kind="chain" data-seed="23" data-nodes="a:Planning agent,p:Operations lead,s:ERP,b:The log"></canvas></figure>
+  </div>
+</section>
+
+<section class="sheet" id="try" aria-labelledby="h-try">
+  <div class="wrap">
+    <div class="anat">
+      <div>
+        <h2 class="d2" id="h-try">Agents propose. People decide.</h2>
+        <p class="lead-in">Every request shows what will change, why, and the sources behind it. The approver can approve, or send it back with a comment. Until then, nothing is written.</p>
+        <ul class="tick" style="margin-top:18px"><li>The change, written in plain words</li><li>The reason, with its sources attached</li><li>The approver named by the skill</li><li>A trace of the decision in the log</li></ul>
+      </div>
+      <div class="ex ex--approve" id="approve" aria-label="Example of an approval request">
+        <p class="tag ex__tag">Example request, try it</p>
+        <p class="ex__kind"><i class="sy sy--agent" aria-hidden="true"></i>Planning agent, skill order-delay</p>
+        <p class="ex__main">Move the delivery date of order 4471 from December 12 to December 18 in the ERP.</p>
+        <dl class="ex__meta">
+          <div><dt>Why</dt><dd>The supplier part arrives December 15. Three sources attached.</dd></div>
+          <div><dt>Approver</dt><dd><i class="sy sy--person" aria-hidden="true"></i>Operations lead</dd></div>
+        </dl>
+        <div class="ex__act">
+          <button type="button" class="btn btn--person" data-act="approve">Approve</button>
+          <button type="button" class="btn btn--line" data-act="back">Send back</button>
+          <button type="button" class="btn btn--text" data-act="reset" hidden>Start over</button>
+        </div>
+        <p class="ex__state" id="approve-state" role="status">Waiting for a person. Nothing has been written.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sheet sheet--plate" aria-labelledby="h-matrix">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="d2" id="h-matrix">Who approves what, written down.</h2>
+      <p class="head__lede">An approval matrix is set for each process, with your leadership, before agents start. Some actions are never taken by an agent.</p>
+    </div>
+    <p class="tag">Example</p>
+    <div class="tbl-wrap">
+      <table class="tbl tbl--stack">
+        <caption class="sr-only">Example approval matrix</caption>
+        <thead><tr><th scope="col">Action</th><th scope="col">Who approves</th><th scope="col">Note</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Draft a quote</th><td data-l="Who approves">Nobody: it is a draft</td><td data-l="Note">Visible only to the account manager</td></tr>
+          <tr><th scope="row">Send a quote to a customer</th><td data-l="Who approves"><span class="who"><i class="sy sy--person" aria-hidden="true"></i>Account manager</span></td><td data-l="Note">Always</td></tr>
+          <tr><th scope="row">Discount above the rule</th><td data-l="Who approves"><span class="who"><i class="sy sy--person" aria-hidden="true"></i>Sales director</span></td><td data-l="Note">Reason recorded with the decision</td></tr>
+          <tr><th scope="row">Change a confirmed delivery date</th><td data-l="Who approves"><span class="who"><i class="sy sy--person" aria-hidden="true"></i>Operations lead</span></td><td data-l="Note">Customer message drafted for review</td></tr>
+          <tr><th scope="row">Create a supplier</th><td data-l="Who approves"><span class="who"><i class="sy sy--person" aria-hidden="true"></i>Purchasing manager</span></td><td data-l="Note">Only with a complete file</td></tr>
+          <tr><th scope="row">Post to the ledger</th><td data-l="Who approves"><span class="pill pill--none">Never by an agent</span></td><td data-l="Note">Agents prepare, people post</td></tr>
+          <tr><th scope="row">Issue a refund</th><td data-l="Who approves"><span class="pill pill--none">Never by an agent</span></td><td data-l="Note">Agents check the claim, people pay</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="sheet" aria-labelledby="h-roles">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="d2" id="h-roles">Roles for people, and for agents.</h2>
+      <p class="head__lede">Agents get roles too, usually narrower than people&rsquo;s. They see only what their job needs.</p>
+    </div>
+    <p class="tag">Example</p>
+    <div class="tbl-wrap">
+      <table class="tbl matrix">
+        <caption class="sr-only">Example access by role</caption>
+        <thead><tr><th scope="col">Role</th><th scope="col">CRM</th><th scope="col">ERP</th><th scope="col">HR system</th><th scope="col">Documents</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><span class="who"><i class="sy sy--agent" aria-hidden="true"></i>Quoting agent</span></th><td>Read, save quotes after approval</td><td>Read prices</td><td class="no">None</td><td>Read</td></tr>
+          <tr><th scope="row"><span class="who"><i class="sy sy--agent" aria-hidden="true"></i>Planning agent</span></th><td class="no">None</td><td>Read, change dates after approval</td><td class="no">None</td><td>Read</td></tr>
+          <tr><th scope="row"><span class="who"><i class="sy sy--agent" aria-hidden="true"></i>Onboarding agent</span></th><td class="no">None</td><td class="no">None</td><td>Read, save plans after approval</td><td>Read</td></tr>
+          <tr><th scope="row"><span class="who"><i class="sy sy--person" aria-hidden="true"></i>Account manager</span></th><td>Read and write</td><td>Read</td><td class="no">None</td><td>Read</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="sheet sheet--plate" aria-labelledby="h-log">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="d2" id="h-log">A log of every action.</h2>
+      <p class="head__lede">Who or what did it, when, on which record, and what happened next. Filter it the way your auditors will.</p>
+    </div>
+    <div class="log-tools">
+      <div class="filters filters--one" data-filter="#log tbody" data-items="tr" style="border:0;padding:0">
+        <div class="filters__row" role="group" aria-label="Actor"><p class="filters__k">Actor</p><div class="chips"><button type="button" class="chip" data-f="who" data-v="" aria-pressed="true">All</button><button type="button" class="chip" data-f="who" data-v="person" aria-pressed="false">People</button><button type="button" class="chip" data-f="who" data-v="agent" aria-pressed="false">Agents</button><button type="button" class="chip" data-f="who" data-v="sys" aria-pressed="false">Systems</button></div></div>
+        <p class="filters__count" aria-live="polite"><b data-count>10</b> <span data-noun>entries</span></p>
+      </div>
+      <p class="tag">Example log</p>
+    </div>
+    <div class="tbl-wrap">
+      <table class="tbl tbl--stack" id="log">
+        <caption class="sr-only">Example audit log</caption>
+        <thead><tr><th scope="col">Time</th><th scope="col">Actor</th><th scope="col">Action</th><th scope="col">Record</th></tr></thead>
+        <tbody>
+          <tr data-who="person"><th scope="row"><code>09:12:04</code></th><td data-l="Actor"><span class="who"><i class="sy sy--person" aria-hidden="true"></i>Customer service lead</span></td><td data-l="Action">Asked why order 4471 is late</td><td data-l="Record"><code>erp.order-4471</code></td></tr>
+          <tr data-who="agent"><th scope="row"><code>09:12:05</code></th><td data-l="Actor"><span class="who"><i class="sy sy--agent" aria-hidden="true"></i>Planning agent</span></td><td data-l="Action">Read the order, routing, stock and 3 supplier messages</td><td data-l="Record"><code>run 8812</code></td></tr>
+          <tr data-who="agent"><th scope="row"><code>09:12:31</code></th><td data-l="Actor"><span class="who"><i class="sy sy--agent" aria-hidden="true"></i>Planning agent</span></td><td data-l="Action">Proposed a new date, December 18, with 3 sources</td><td data-l="Record"><code>approval 2203</code></td></tr>
+          <tr data-who="person"><th scope="row"><code>09:40:12</code></th><td data-l="Actor"><span class="who"><i class="sy sy--person" aria-hidden="true"></i>Operations lead</span></td><td data-l="Action">Approved the new date</td><td data-l="Record"><code>approval 2203</code></td></tr>
+          <tr data-who="sys"><th scope="row"><code>09:40:13</code></th><td data-l="Actor"><span class="who"><i class="sy sy--sys" aria-hidden="true"></i>ERP connector</span></td><td data-l="Action">Wrote the delivery date</td><td data-l="Record"><code>erp.order-4471</code></td></tr>
+          <tr data-who="agent"><th scope="row"><code>09:40:20</code></th><td data-l="Actor"><span class="who"><i class="sy sy--agent" aria-hidden="true"></i>Planning agent</span></td><td data-l="Action">Drafted the message to the customer</td><td data-l="Record"><code>approval 2204</code></td></tr>
+          <tr data-who="person"><th scope="row"><code>09:52:47</code></th><td data-l="Actor"><span class="who"><i class="sy sy--person" aria-hidden="true"></i>Customer service lead</span></td><td data-l="Action">Sent the message back: shorter, and offer a call</td><td data-l="Record"><code>approval 2204</code></td></tr>
+          <tr data-who="agent"><th scope="row"><code>09:53:02</code></th><td data-l="Actor"><span class="who"><i class="sy sy--agent" aria-hidden="true"></i>Planning agent</span></td><td data-l="Action">Corrected the draft</td><td data-l="Record"><code>approval 2204</code></td></tr>
+          <tr data-who="person"><th scope="row"><code>09:55:30</code></th><td data-l="Actor"><span class="who"><i class="sy sy--person" aria-hidden="true"></i>Customer service lead</span></td><td data-l="Action">Approved and sent the message</td><td data-l="Record"><code>approval 2204</code></td></tr>
+          <tr data-who="sys"><th scope="row"><code>09:55:31</code></th><td data-l="Actor"><span class="who"><i class="sy sy--sys" aria-hidden="true"></i>Support desk connector</span></td><td data-l="Action">Logged the message on the customer file</td><td data-l="Record"><code>desk.case-5520</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="sheet" aria-labelledby="h-review">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="d2" id="h-review">A monthly review with your leadership.</h2>
+      <p class="head__lede">The log is not only for audits. Once a month, it tells you what to extend, what to fix and what to stop.</p>
+    </div>
+    <ol class="flow">
+      <li><h3>Gains</h3><p>Time, errors and cost per case for each process, against the baseline measured before the build.</p></li>
+      <li><h3>Send-backs</h3><p>What people corrected or refused, and why. It shows which skills and rules need work.</p></li>
+      <li><h3>Rules to update</h3><p>Entries past their review date, and new entries proposed by agents, waiting for their owners.</p></li>
+      <li><h3>Decisions</h3><p>Extend, fix or stop, process by process. Decisions that set a rule go into memory.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sheet sheet--plate" aria-labelledby="h-guard">
+  <div class="wrap">
+    <h2 class="d2" id="h-guard">The guardrails, in one place.</h2>
+    <ul class="guard">
+      <li><h3>Read first</h3><p>Agents read your systems. A person approves before anything is written or sent.</p></li>
+      <li><h3>Access by role</h3><p>People and agents see only what their role allows.</p></li>
+      <li><h3>Everything traced</h3><p>Each answer cites its sources and each action is logged.</p></li>
+      <li><h3>Your data stays put</h3><p>It stays in the tools you have approved and is not used to train AI models.</p></li>
+      <li><h3>Free to leave</h3><p>If you stop, your data, your rules and your brain stay with you.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sheet" aria-labelledby="h-next">
+  <div class="wrap">
+    <h2 class="d2" id="h-next">Read next.</h2>
+    <!--@cards items="/resources/human-approval-by-design/,/platform/security/,/resources/measuring-the-gain/" cols="3"-->
+  </div>
+</section>

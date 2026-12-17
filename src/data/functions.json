@@ -1,0 +1,86 @@
+{
+  "sales": {
+    "h1": "Sales, prepared from what your company knows.",
+    "lede": "Quotes, tenders, account briefs and discount requests, drafted from your prices, contracts and rules. Your people review, decide and sign.",
+    "scene": "p:Account manager,b:The brain,a:quote-renewal,p:Sales director,s:CRM",
+    "pains": [
+      ["Quotes wait for the few people who know the exceptions", "Prices live in the ERP, terms in old agreements, and the rules in a director\u2019s head."],
+      ["Tenders are answered from scratch", "Good answers from past bids are hard to find, so each tender restarts the work."],
+      ["Discounts are decided case by case", "Margin floors and past exceptions are not at hand when the customer is waiting."]
+    ],
+    "skills": [["quote-renewal", "Prepares renewal quotes with last year\u2019s terms and flags exceptions."], ["tender-draft", "Drafts tender answers from approved content and flags what needs an expert."], ["account-brief", "Writes a one-page brief before a customer meeting."], ["deal-desk", "Checks a discount against margin rules and prepares options."], ["order-confirmation", "Checks an order against the quote and the contract before it is confirmed."]],
+    "systems": "CRM, ERP prices and costs, contracts, past bids and product sheets.",
+    "vendors": ["Salesforce", "HubSpot", "Microsoft Dynamics 365"],
+    "guides": ["/resources/writing-rules-for-ai-agents/", "/resources/choosing-your-first-process/"]
+  },
+  "operations": {
+    "h1": "Operations, with every order, supplier and incident in context.",
+    "lede": "Late orders, supplier files, quality incidents and purchase requests, prepared from your ERP, your documents and your rules. Your leads decide.",
+    "scene": "p:Customer service,b:The brain,a:order-delay,p:Operations lead,s:ERP",
+    "pains": [
+      ["Answers depend on who is in the office", "The reason an order is late sits in an email thread, a supplier portal and someone\u2019s memory."],
+      ["Supplier files are checked by hand", "Requirements are spread across policies, quality agreements and certificates with expiry dates."],
+      ["Incidents start from a blank page", "Similar past cases exist, but nobody has time to look for them."]
+    ],
+    "skills": [["order-delay", "Finds why an order is late and prepares delivery options."], ["supplier-onboarding", "Checks a new supplier against your requirements."], ["incident-analysis", "Finds similar incidents and drafts a containment plan."], ["purchase-request", "Matches a request to contracts, catalog and budget."], ["stock-alert", "Explains a stock shortage and proposes transfers or orders."]],
+    "systems": "ERP, MES and quality records, supplier portals, documents and email.",
+    "vendors": ["Microsoft Dynamics 365", "Oracle NetSuite", "SAP"],
+    "guides": ["/resources/choosing-your-first-process/", "/resources/human-approval-by-design/"]
+  },
+  "finance": {
+    "h1": "Finance, with every number tied to its source.",
+    "lede": "Variances, invoice matching, credit decisions and billing schedules, prepared from your ledger, contracts and policies. Nothing is posted without a person\u2019s approval.",
+    "scene": "p:Controller,b:The brain,a:close-variance,p:CFO,s:Ledger",
+    "pains": [
+      ["The close is a race against the calendar", "Explaining variances means digging through entries, contracts and past closings."],
+      ["Mismatched invoices pile up", "Price, quantity and receipt checks take hours, and the exceptions hide in the volume."],
+      ["Credit and billing rules live in people\u2019s heads", "Policies exist, but applying them to each case takes time nobody has."]
+    ],
+    "skills": [["close-variance", "Explains a variance entry by entry and drafts the commentary."], ["invoice-match", "Matches invoices to orders and receipts and explains each mismatch."], ["credit-review", "Sums up a customer\u2019s risk and recommends a decision."], ["contract-billing", "Builds a billing schedule from a signed contract."], ["expense-check", "Checks expense claims against the travel policy."]],
+    "systems": "ERP and ledger, banking exports, contracts, budgets and policies.",
+    "vendors": ["Oracle NetSuite", "Microsoft Dynamics 365", "SAP", "QuickBooks Online", "Xero", "Stripe"],
+    "guides": ["/resources/measuring-the-gain/", "/resources/human-approval-by-design/"]
+  },
+  "people": {
+    "h1": "People teams, freed from the questions and the paperwork.",
+    "lede": "Onboarding plans, policy answers, hiring kits and mandatory trainings, prepared from your HR system and your policies. Sensitive cases always go to a person.",
+    "scene": "p:Team manager,b:The brain,a:onboarding-plan,p:HR,s:HR system",
+    "pains": [
+      ["The same policy questions, every day", "Answers depend on the country, the contract and the collective agreement."],
+      ["Onboarding is rebuilt for each hire", "Trainings, accesses and the first weeks are planned by hand every time."],
+      ["Mandatory trainings expire unnoticed", "Expiry dates sit in records that nobody checks until an audit."]
+    ],
+    "skills": [["onboarding-plan", "Plans the first two weeks, trainings and accesses."], ["policy-answer", "Answers policy questions and quotes the policy."], ["hiring-kit", "Drafts the job description and the interview kit."], ["training-renewal", "Lists renewals due and proposes sessions."], ["offboarding-check", "Lists the accesses and equipment to recover when someone leaves."]],
+    "systems": "HR system, policies and agreements, training records, team calendars.",
+    "vendors": ["Workday", "Microsoft 365", "Google Workspace"],
+    "guides": ["/resources/human-approval-by-design/", "/resources/writing-rules-for-ai-agents/"]
+  },
+  "support": {
+    "h1": "Support that answers with the fix, not a search result.",
+    "lede": "Ticket replies, warranty claims, field reports and the knowledge behind them, prepared from your product guides, history and terms. Your team checks and sends.",
+    "scene": "p:Support agent,b:The brain,a:ticket-resolve,p:Support lead,s:Support desk",
+    "pains": [
+      ["Fixes are known, but not written down", "The answer exists in a past ticket or in an expert\u2019s head, not where the next agent looks."],
+      ["Claims take days to decide", "Terms, serial numbers and history sit in three different systems."],
+      ["Field reports wait for the evening", "Technicians write reports after the visit, from memory."]
+    ],
+    "skills": [["ticket-resolve", "Drafts a reply with the fix and links similar tickets."], ["warranty-check", "Checks a claim against the terms and the history."], ["field-report", "Writes the visit report and a follow-up quote."], ["knowledge-review", "Turns last week\u2019s fixes into proposed memory entries."], ["escalation-brief", "Prepares the file when a ticket goes to engineering."]],
+    "systems": "Support desk, product guides and release notes, ERP, field service tools.",
+    "vendors": ["Zendesk", "Intercom", "ServiceNow"],
+    "guides": ["/resources/writing-rules-for-ai-agents/", "/resources/measuring-the-gain/"]
+  },
+  "leadership": {
+    "h1": "Leadership, with the decisions that matter and their sources.",
+    "lede": "Weekly briefs, business reviews, decisions turned into rules, and a monthly view of what AI actually changed. You decide; the brain remembers.",
+    "scene": "p:COO,b:The brain,a:weekly-brief,p:Executive committee,b:Memory",
+    "pains": [
+      ["Reviews are built by hand every month", "Analysts spend days gathering numbers that already exist in your systems."],
+      ["Decisions are made, then forgotten", "A rule set in a committee rarely reaches the people and tools that should apply it."],
+      ["AI spending is hard to judge", "Pilots report activity, not the gain against how the work was done before."]
+    ],
+    "skills": [["weekly-brief", "Lists what needs your decision this week, with sources."], ["business-review", "Drafts the monthly review and explains the variances."], ["rule-update", "Turns a decision into a rule and tests the skills that use it."], ["gains-review", "Compares each process with its baseline every month."], ["board-pack", "Assembles the board pack from approved sections."]],
+    "systems": "Control logs, finance and planning, CRM pipeline, data warehouse.",
+    "vendors": ["Snowflake", "Databricks", "Google Workspace", "Microsoft 365"],
+    "guides": ["/resources/measuring-the-gain/", "/resources/what-is-a-company-brain/"]
+  }
+}

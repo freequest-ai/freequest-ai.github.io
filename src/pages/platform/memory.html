@@ -1,0 +1,115 @@
+<!--{"path": "/platform/memory/", "title": "Memory: what your company knows", "crumb": "Memory", "crumbs": [["Platform", "/platform/"]], "section": "platform", "card": "Memory", "summary": "Rules, cases, decisions and know-how, each with an owner and a review date.", "description": "The memory layer of the Freequest AI brain: your rules, past cases, decisions and expert know-how, written once in plain language, each with an owner, a review date and access rights."}-->
+<section class="ph" aria-labelledby="h1">
+  <div class="wrap ph__in">
+    <div class="ph__text">
+      <!--@crumbs-->
+      <h1 class="d1 d1--page" id="h1">Memory: what your company knows, written down once.</h1>
+      <p class="lede">Rules, past cases, decisions and the know-how of your best experts. Every entry has an owner, a review date and access rights, so people and agents can rely on it.</p>
+      <div class="ph__cta"><a class="btn btn--solid btn--lg" href="/contact/">Talk to us</a><a class="btn btn--line btn--lg" href="#ask-it">Ask the brain</a></div>
+    </div>
+    <figure class="ph__fig" aria-hidden="true"><canvas class="scene" data-kind="hub" data-seed="3" data-nodes="b:Memory,s:Documents,s:ERP,s:CRM,s:Support desk,p:Your experts"></canvas></figure>
+  </div>
+</section>
+
+<section class="sheet" aria-labelledby="h-kinds">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="d2" id="h-kinds">Five kinds of entries.</h2>
+      <p class="head__lede">Memory is not a copy of your documents. It holds what your company has decided and learned, in a form people and agents can apply.</p>
+    </div>
+    <p class="tag">Examples</p>
+    <ul class="kinds" style="margin-top:14px">
+      <li class="kind"><h3>Rule</h3><p>What must happen, and who decides when it does not.</p><blockquote>Renewal discounts above 12% need the sales director&rsquo;s approval.<small>Owner: head of sales operations. Review: March 2027.</small></blockquote></li>
+      <li class="kind"><h3>Case</h3><p>A past situation, what was done, and why.</p><blockquote>2025 renewal, packaging customer: 15% approved against a three-year commitment.<small>Owner: sales director. Source: CRM, deal 2025-118.</small></blockquote></li>
+      <li class="kind"><h3>Decision</h3><p>A choice made by leadership that now applies everywhere.</p><blockquote>Orders above $50,000 need a second approver.<small>Owner: executive committee. Since: November 2026.</small></blockquote></li>
+      <li class="kind"><h3>Know-how</h3><p>What your experts know from experience, captured in interviews.</p><blockquote>Coating suppliers renew their certificates in the first quarter. Ask for the new one in January.<small>Owner: purchasing manager.</small></blockquote></li>
+      <li class="kind"><h3>Definition</h3><p>What your words mean, so every agent reads them the same way.</p><blockquote>A key account is a customer above $1M of orders over the last 12 months.<small>Owner: chief commercial officer.</small></blockquote></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sheet sheet--plate" id="ask-it" aria-labelledby="h-ask">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="d2" id="h-ask">Answers that show where they come from.</h2>
+      <p class="head__lede">Pick a question. The answer cites the entries it relies on, and the entries light up on the right.</p>
+    </div>
+    <div class="ask" id="ask">
+      <div class="ask__main">
+        <div class="chips" role="group" aria-label="Choose a question">
+          <button type="button" class="chip" data-q="0" aria-pressed="true">A 15% discount?</button>
+          <button type="button" class="chip" data-q="1" aria-pressed="false">Changing a delivery date</button>
+          <button type="button" class="chip" data-q="2" aria-pressed="false">An expired certificate</button>
+        </div>
+        <p class="ask__q">Can we give this customer 15% off on the renewal?</p>
+        <div class="ask__a" aria-live="polite"></div>
+        <p class="note">Example. The answers are scripted to show how the brain cites its sources.</p>
+      </div>
+      <div class="ask__side">
+        <h3>Memory entries</h3>
+        <ul class="mem">
+          <li data-id="e1"><p class="mem__k"><b>Rule</b><span>Head of sales operations</span></p>Renewal discounts above 12% need the sales director&rsquo;s approval.</li>
+          <li data-id="e2"><p class="mem__k"><b>Case</b><span>Sales director</span></p>2025 renewal, packaging customer: 15% approved against a three-year commitment.</li>
+          <li data-id="e3"><p class="mem__k"><b>Rule</b><span>Chief financial officer</span></p>Margin after discount stays above 22% on the packaging line.</li>
+          <li data-id="e4"><p class="mem__k"><b>Rule</b><span>Head of operations</span></p>A change to a confirmed delivery date needs the operations lead&rsquo;s approval.</li>
+          <li data-id="e5"><p class="mem__k"><b>Know-how</b><span>Purchasing manager</span></p>Coating suppliers renew their certificates in the first quarter.</li>
+          <li data-id="e6"><p class="mem__k"><b>Rule</b><span>Quality manager</span></p>A supplier with an expired certificate cannot receive a new order.</li>
+        </ul>
+      </div>
+    </div>
+    <script type="application/json" id="ask-data">[
+      {"q": "Can we give this customer 15% off on the renewal?", "cites": ["e1", "e2", "e3"], "a": "Not on your own. Discounts above 12% need the **sales director\u2019s approval** [1]. There is a precedent: 15% was approved in 2025 against a three-year commitment [2]. At 15%, the margin on the packaging line stays above the 22% floor [3], so the sales director can approve it if the customer commits again."},
+      {"q": "Who approves a change to a confirmed delivery date?", "cites": ["e4"], "a": "The **operations lead** [1]. An agent can prepare the new date and the message to the customer, but nothing is written to the ERP and nothing is sent until the operations lead approves."},
+      {"q": "A coating supplier\u2019s certificate expired last week. Can we still order?", "cites": ["e6", "e5"], "a": "No. A supplier with an expired certificate **cannot receive a new order** [1]. Coating suppliers usually renew in the first quarter [2]: ask for the new certificate now. The order can go out once quality has checked it."}
+    ]</script>
+  </div>
+</section>
+
+<section class="sheet" aria-labelledby="h-build">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="d2" id="h-build">How memory is built, and kept true.</h2>
+      <p class="head__lede">It starts with one process, and grows with each one you add.</p>
+    </div>
+    <ol class="flow">
+      <li><h3>Collect</h3><p>We read the documents, the systems and the past cases of the process, and interview the experts who run it.</p></li>
+      <li><h3>Write</h3><p>Each rule, case and piece of know-how becomes an entry in plain language, with its source.</p></li>
+      <li><h3>Check</h3><p>Each entry gets an owner in your company, who validates it before any agent uses it.</p></li>
+      <li><h3>Keep current</h3><p>Review dates come up, and agents propose new entries when they meet a case memory does not cover. Owners approve or reject.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sheet sheet--plate" aria-labelledby="h-fields">
+  <div class="wrap split">
+    <div class="split__head">
+      <h2 class="d2" id="h-fields">Every entry carries five fields.</h2>
+      <p class="head__lede">They are what make an entry safe to rely on. An entry without an owner is not used by agents.</p>
+    </div>
+    <dl class="kv">
+      <div><dt>Owner</dt><dd>The person in your company responsible for the entry. Only the owner can change it.</dd></div>
+      <div><dt>Review date</dt><dd>When the owner confirms it is still true. Entries past their date are flagged in the monthly review.</dd></div>
+      <div><dt>Visible to</dt><dd>Which roles, for people and agents, can read it. A pricing rule is not visible to the onboarding agent.</dd></div>
+      <div><dt>Source</dt><dd>Where it comes from: a policy section, a record, a committee decision, an interview.</dd></div>
+      <div><dt>History</dt><dd>Every version, with who changed it, when and why.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sheet" aria-labelledby="h-not">
+  <div class="wrap">
+    <h2 class="d2 d2--wide" id="h-not">What memory is not.</h2>
+    <ul class="why">
+      <li><h3>Not a copy of everything</h3><p>Your documents stay where they are. Memory holds what you decided and learned, and points to its sources.</p></li>
+      <li><h3>Not a training set</h3><p>AI models are not trained on your memory. It stays readable, and owned by your people.</p></li>
+      <li><h3>Not frozen</h3><p>Rules change. Owners update their entries, and agents apply the new version from their next run.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sheet sheet--plate" aria-labelledby="h-next">
+  <div class="wrap">
+    <h2 class="d2" id="h-next">Read next.</h2>
+    <!--@cards items="/platform/skills/,/resources/writing-rules-for-ai-agents/,/platform/control/" cols="3"-->
+  </div>
+</section>

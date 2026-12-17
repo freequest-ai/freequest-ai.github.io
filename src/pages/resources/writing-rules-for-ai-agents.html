@@ -1,0 +1,58 @@
+<!--{"path": "/resources/writing-rules-for-ai-agents/", "title": "Writing business rules an AI agent can follow", "crumb": "Writing rules an agent can follow", "crumbs": [["Resources", "/resources/"]], "section": "resources", "type": "guide", "order": 3, "updated": "2026-12-17", "kind": "Guide", "card": "Writing rules an agent can follow", "summary": "Thresholds as numbers, exceptions as routes to a person, and an owner for every rule.", "description": "How to write business rules that AI agents apply correctly: the anatomy of a rule, before-and-after examples, exceptions, conflicts between rules, and how to keep rules current."}-->
+<section class="ph ph--text" aria-labelledby="h1">
+  <div class="wrap ph__in">
+    <div class="ph__text">
+      <!--@crumbs-->
+      <h1 class="d1 d1--page" id="h1">Writing business rules an AI agent can follow.</h1>
+      <p class="lede">Most rules were written for people who already knew the context. Agents do not. Here is how to write rules that both can apply the same way.</p>
+      <p class="byline">Guide, <!--@readtime-->. Updated December 17, 2026.</p>
+    </div>
+  </div>
+</section>
+<section class="sheet" style="border-top:0;padding-top:clamp(24px,3vw,40px)">
+  <div class="wrap guide">
+    <!--@toc-->
+    <article class="prose">
+      <div class="keys"><p>In short</p><ul><li>One rule per entry: a condition, what happens, and who decides when it does not apply.</li><li>Write thresholds as numbers and scopes as lists. Vague words are where agents and people disagree.</li><li>Every rule has an owner, a review date and a source. A rule without an owner is not used.</li></ul></div>
+
+      <h2 id="why">Why rules break when agents read them</h2>
+      <p>A policy written for people relies on what they already know. &ldquo;Big discounts need approval&rdquo; works in a team where everyone knows what big means and who approves. An agent does not know, so it guesses, and a guess is exactly what you do not want.</p>
+      <p>Three things break most often: <strong>vague words</strong> such as big, urgent or key; <strong>hidden exceptions</strong> that everyone applies and nobody wrote down; and <strong>several versions</strong> of the same rule in different documents.</p>
+
+      <h2 id="anatomy">The anatomy of a good rule</h2>
+      <ul>
+        <li><strong>A condition</strong>: when the rule applies, with numbers where there are thresholds.</li>
+        <li><strong>An outcome</strong>: what must happen, or must not.</li>
+        <li><strong>A route for exceptions</strong>: who decides when the case falls outside the rule.</li>
+        <li><strong>A scope</strong>: which products, countries, customers or teams it covers.</li>
+        <li><strong>An owner</strong>: the person who can change it, and answers for it.</li>
+        <li><strong>A review date and a source</strong>: when it is checked again, and where it comes from.</li>
+      </ul>
+
+      <h2 id="pairs">Before and after</h2>
+      <div class="pair"><div><p class="pair__k">Before</p><p>Big discounts need approval.</p></div><div class="pair__good"><p class="pair__k">After</p><p>Renewal discounts above 12% need the sales director&rsquo;s approval. Applies to renewals, all product lines. Owner: head of sales operations.</p></div></div>
+      <div class="pair"><div><p class="pair__k">Before</p><p>Check that the supplier is compliant.</p></div><div class="pair__good"><p class="pair__k">After</p><p>A supplier can receive an order only if its quality and insurance certificates are valid on the order date. If either expires within 30 days, ask for the new one. Owner: quality manager.</p></div></div>
+      <div class="pair"><div><p class="pair__k">Before</p><p>Urgent tickets go first.</p></div><div class="pair__good"><p class="pair__k">After</p><p>A ticket is urgent when the customer&rsquo;s production is stopped, or when a key account reports it. Urgent tickets get a first reply within two hours. Owner: head of support.</p></div></div>
+      <p>In each case, the after version is longer, and easier: a person and an agent reading it reach the same decision.</p>
+
+      <h2 id="exceptions">Exceptions are routes, not loopholes</h2>
+      <p>Every rule meets cases it did not foresee. The worst outcome is an agent that quietly decides anyway. The best is an agent that recognizes the exception, stops, and sends the case to the person the rule names, with its reasons.</p>
+      <p>So write the route into the rule: <em>above this threshold, the sales director decides</em>. When the same exception keeps coming back, it is a sign that the rule needs a new line, and the owner is the one to write it.</p>
+
+      <h2 id="conflicts">When rules conflict</h2>
+      <p>Two rules will sometimes point in different directions: a margin floor set by finance and a key-account policy set by sales. Three practices keep this manageable.</p>
+      <ol><li><strong>Narrow scopes.</strong> A rule that says exactly what it covers conflicts less often.</li><li><strong>A named arbiter.</strong> When two owners&rsquo; rules collide, decide in advance who settles it.</li><li><strong>Stop and ask.</strong> An agent that finds two rules in conflict does not choose. It sends the case to a person, and the conflict is logged for the owners.</li></ol>
+
+      <h2 id="alive">Keeping rules alive</h2>
+      <p>Rules change: prices, thresholds, suppliers, regulations. A rule that is no longer true is worse than no rule, because agents will apply it with confidence.</p>
+      <ul><li><strong>Review dates</strong> bring each rule back to its owner on a schedule.</li><li><strong>Send-backs</strong> show where people keep correcting agents, often because a rule is out of date.</li><li><strong>Proposals</strong> from agents flag cases no rule covers. The owner accepts, rejects or rewrites.</li></ul>
+      <p>This is what the memory of a company brain is designed for. <a href="/platform/memory/">See how memory works</a>.</p>
+    </article>
+  </div>
+</section>
+<section class="sheet sheet--plate" aria-labelledby="h-next">
+  <div class="wrap">
+    <h2 class="d2" id="h-next">Read next.</h2>
+    <!--@cards items="/platform/memory/,/resources/human-approval-by-design/,/resources/glossary/" cols="3"-->
+  </div>
+</section>

@@ -1,0 +1,89 @@
+<!--{"path": "/platform/connectors/", "title": "Connectors: where your work lives", "crumb": "Connectors", "crumbs": [["Platform", "/platform/"]], "section": "platform", "card": "Connectors", "summary": "Live links to your systems on the open Model Context Protocol, checked at each vendor.", "description": "The connectors layer of the Freequest AI brain: live links to your ERP, CRM, HR system, support desk and documents on the open Model Context Protocol, with the systems whose vendor publishes an MCP server."}-->
+<section class="ph" aria-labelledby="h1">
+  <div class="wrap ph__in">
+    <div class="ph__text">
+      <!--@crumbs-->
+      <h1 class="d1 d1--page" id="h1">Connectors: the brain works where your work already lives.</h1>
+      <p class="lede">Live links to your ERP, your CRM, your HR system, your support desk and your documents, on the open Model Context Protocol. Nothing is migrated or replaced.</p>
+      <div class="ph__cta"><a class="btn btn--solid btn--lg" href="/contact/">Talk to us</a><a class="btn btn--line btn--lg" href="#named">See the named systems</a></div>
+    </div>
+    <figure class="ph__fig" aria-hidden="true"><canvas class="scene" data-kind="hub" data-seed="17" data-nodes="b:The brain,s:ERP,s:CRM,s:HR,s:Support desk,s:Documents,s:Data warehouse"></canvas></figure>
+  </div>
+</section>
+
+<section class="sheet" aria-labelledby="h-what">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="d2" id="h-what">What a connector does, and what it may not.</h2>
+      <p class="head__lede">A connector gives agents a short list of actions on one system. Each action is either a read or a write, and writes wait for a person.</p>
+    </div>
+    <div class="anat">
+      <div class="ex" aria-label="Example of a connector">
+        <p class="tag">Example connector</p>
+<pre class="code"><code><b>connector</b>: crm
+<b>protocol</b>: Model Context Protocol
+<b>read tools</b>:
+  - crm.search_accounts
+  - crm.get_account
+  - crm.get_contract
+<b>write tools</b>:
+  - crm.save_quote   <i># approval: account manager</i>
+<b>access</b>: role quoting-agent, sales accounts only
+<b>log</b>: every call, with the agent, the skill and the run</code></pre>
+      </div>
+      <ol class="anat__notes">
+        <li><b>Read tools first</b><span>Agents start with read access only. Most of the value comes from reading well.</span></li>
+        <li><b>Write tools, one by one</b><span>Each write action is granted separately, and waits for the approval its skill names.</span></li>
+        <li><b>Access by role</b><span>Each agent works under a role with the narrowest access its job needs.</span></li>
+        <li><b>Every call logged</b><span>What was read or written, by which agent, for which skill and which run.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sheet sheet--plate" id="named" aria-labelledby="h-named">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="d2" id="h-named">Named systems, checked at the source.</h2>
+      <p class="head__lede">These <!--@count what="connectors"--> systems have an MCP server published by their own vendor. {{brand}} connects to it, rather than building a copy.</p>
+    </div>
+    <!--@connectors-->
+  </div>
+</section>
+
+<section class="sheet" aria-labelledby="h-build">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="d2" id="h-build">When there is no connector, we build it.</h2>
+      <p class="head__lede">Older ERPs, industry software, machines, a database nobody touches: if it has an API, files or a database, a connector can be built.</p>
+    </div>
+    <ol class="flow flow--3">
+      <li><h3>Build, read-only first</h3><p>On your system&rsquo;s API or database, with the actions your skills need and nothing more.</p></li>
+      <li><h3>Test with your IT team</h3><p>On real data, in your environment, with your team reviewing what it can reach.</p></li>
+      <li><h3>Maintain</h3><p>Documented, kept working when your systems change, and included in the subscription.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sheet sheet--plate" aria-labelledby="h-it">
+  <div class="wrap split">
+    <div class="split__head">
+      <h2 class="d2" id="h-it">What we agree with your IT team.</h2>
+      <p class="head__lede">Before any connector goes live. Your team decides.</p>
+    </div>
+    <dl class="kv">
+      <div><dt>Accounts</dt><dd>A dedicated account for each connector, with the narrowest role that works.</dd></div>
+      <div><dt>Where it runs</dt><dd>In your cloud or your network, next to the system it serves.</dd></div>
+      <div><dt>Secrets</dt><dd>Kept in your own vault. Nobody copies them into a document or a chat.</dd></div>
+      <div><dt>Review</dt><dd>Your team reviews each connector, its actions and its access before go-live.</dd></div>
+      <div><dt>Switch-off</dt><dd>Any connector can be switched off by your team at any time, without breaking the others.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sheet" aria-labelledby="h-next">
+  <div class="wrap">
+    <h2 class="d2" id="h-next">Read next.</h2>
+    <!--@cards items="/resources/connecting-systems-with-mcp/,/platform/security/,/platform/control/" cols="3"-->
+  </div>
+</section>

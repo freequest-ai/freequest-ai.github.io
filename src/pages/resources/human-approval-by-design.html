@@ -1,0 +1,76 @@
+<!--{"path": "/resources/human-approval-by-design/", "title": "Human approval by design", "crumb": "Human approval by design", "crumbs": [["Resources", "/resources/"]], "section": "resources", "type": "guide", "order": 4, "updated": "2026-12-17", "kind": "Guide", "summary": "Where people must sign, how to keep approvals fast, and when an approval can be relaxed.", "description": "How to design human approval into AI agents: what needs a signature, how to keep approvals fast and real, what to log, and when an approval can be relaxed."}-->
+<section class="ph ph--text" aria-labelledby="h1">
+  <div class="wrap ph__in">
+    <div class="ph__text">
+      <!--@crumbs-->
+      <h1 class="d1 d1--page" id="h1">Human approval by design.</h1>
+      <p class="lede">Agents that act alone are a risk. Agents that ask for approval on everything are a burden. The answer is to decide in advance, action by action, who signs what.</p>
+      <p class="byline">Guide, <!--@readtime-->. Updated December 17, 2026.</p>
+    </div>
+  </div>
+</section>
+<section class="sheet" style="border-top:0;padding-top:clamp(24px,3vw,40px)">
+  <div class="wrap guide">
+    <!--@toc-->
+    <article class="prose">
+      <div class="keys"><p>In short</p><ul><li>Sort every agent action by what it changes: reading, drafting, writing inside, sending outside, or something that cannot be undone.</li><li>Approvals go to roles, not to whoever happens to be online, and show the reasons and sources on one screen.</li><li>Relax an approval only on evidence, by decision of the owner, and log the change.</li></ul></div>
+
+      <h2 id="why">Why approval is part of the design</h2>
+      <p>An AI agent can read a hundred records in the time a person reads one. That speed is the point, and the risk. A wrong rule applied a hundred times does a hundred times the damage.</p>
+      <p>Approval is not a brake added at the end. It decides how the work is cut: what the agent prepares, what the person checks, and what is recorded. Designed well, it makes the agent faster to adopt, because people can see what it does before it does it.</p>
+
+      <h2 id="levels">Five levels of action</h2>
+      <p>Sort every action an agent can take by what it changes. Most companies settle on five levels.</p>
+      <div class="tbl-wrap"><table class="tbl tbl--stack">
+        <thead><tr><th scope="col">Level</th><th scope="col">Examples</th><th scope="col">Approval</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Read</th><td data-l="Examples">Look up an order, read a contract, search past cases.</td><td data-l="Approval">None, within the agent&rsquo;s access rights.</td></tr>
+          <tr><th scope="row">Draft</th><td data-l="Examples">Prepare a quote, a reply, a variance note.</td><td data-l="Approval">Reviewed by the person who uses it.</td></tr>
+          <tr><th scope="row">Write inside</th><td data-l="Examples">Update a record in the CRM or the ERP.</td><td data-l="Approval">Approved by the role that owns the record.</td></tr>
+          <tr><th scope="row">Send outside</th><td data-l="Examples">Email a customer, a supplier or a candidate.</td><td data-l="Approval">Approved by a named role, every time.</td></tr>
+          <tr><th scope="row">Irreversible</th><td data-l="Examples">Pay, sign, delete, file with an authority.</td><td data-l="Approval">Not done by agents. They prepare; a person acts.</td></tr>
+        </tbody>
+      </table></div>
+      <p>The table is a starting point. Each company sets its own, process by process, and writes it into the approval matrix. <a href="/platform/control/">See an example matrix</a>.</p>
+
+      <h2 id="fast">Approvals people actually do</h2>
+      <p>An approval that takes ten minutes gets skipped or rubber-stamped. Four practices keep it fast and real.</p>
+      <ol>
+        <li><strong>One screen.</strong> What the agent proposes, why, and the sources it used, side by side.</li>
+        <li><strong>The difference, not the document.</strong> For an update, show what changes. For a draft, show where it departs from the usual.</li>
+        <li><strong>Three answers.</strong> Approve, edit, or send back with a note. The note goes to the skill&rsquo;s owner.</li>
+        <li><strong>In the tools people use.</strong> The approval reaches the approver where they already work, not in one more inbox.</li>
+      </ol>
+
+      <h2 id="who">Who approves</h2>
+      <p>Approvals go to roles, not to individuals: the account owner, the finance controller, the plant manager. When a person is away, the role has a deputy, and the brain knows who it is.</p>
+      <p>Thresholds decide the level: a quote below a set discount goes to the account owner, above it to the sales director. The rule that sets the threshold is a memory entry with an owner, like any other. <a href="/resources/writing-rules-for-ai-agents/">How to write it</a>.</p>
+
+      <h2 id="log">What to log</h2>
+      <ul>
+        <li>What the agent proposed, and the sources and rules it used</li>
+        <li>Who approved, edited or sent back, and when</li>
+        <li>What was finally written or sent, and where</li>
+      </ul>
+      <p>The log answers the two questions that matter after the fact: why did this happen, and who decided. It also shows where people keep correcting the agent, which is where a rule or a skill needs work.</p>
+
+      <h2 id="relax">When to relax an approval</h2>
+      <p>Some approvals become routine: the person approves the same thing, the same way, every time. Relaxing them can be reasonable, under three conditions.</p>
+      <ol><li><strong>Evidence.</strong> A record of cases where the approver changed nothing, over a period the owner judges long enough.</li><li><strong>A decision.</strong> The owner of the process decides, not the agent and not the vendor.</li><li><strong>A trace.</strong> The change is logged, reviewed at the monthly review, and reversible in a day.</li></ol>
+      <p>Actions that send outside or cannot be undone keep their approval.</p>
+
+      <h2 id="avoid">Patterns to avoid</h2>
+      <ul>
+        <li><strong>Approval fatigue.</strong> Asking for a signature on every read teaches people to click without looking.</li>
+        <li><strong>Approval by email thread.</strong> A reply that says &ldquo;ok&rdquo; is not a record of who approved what.</li>
+        <li><strong>The agent as approver.</strong> One agent checking another can catch errors. It does not replace a person&rsquo;s signature.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+<section class="sheet sheet--plate" aria-labelledby="h-next">
+  <div class="wrap">
+    <h2 class="d2" id="h-next">Read next.</h2>
+    <!--@cards items="/platform/control/,/resources/connecting-systems-with-mcp/,/platform/security/" cols="3"-->
+  </div>
+</section>

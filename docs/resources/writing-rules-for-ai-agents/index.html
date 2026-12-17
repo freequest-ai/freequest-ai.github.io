@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing business rules an AI agent can follow | Freequest AI</title>
+
+<meta name="description" content="How to write business rules that AI agents apply correctly: the anatomy of a rule, before-and-after examples, exceptions, conflicts between rules, and how to keep rules current.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://www.freequest.ai/resources/writing-rules-for-ai-agents/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Freequest AI">
+<meta property="og:title" content="Writing business rules an AI agent can follow">
+<meta property="og:description" content="How to write business rules that AI agents apply correctly: the anatomy of a rule, before-and-after examples, exceptions, conflicts between rules, and how to keep rules current.">
+<meta property="og:url" content="https://www.freequest.ai/resources/writing-rules-for-ai-agents/">
+<meta property="og:image" content="https://www.freequest.ai/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Freequest AI. The AI brain of your company.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.freequest.ai/"}, {"@type": "ListItem", "position": 2, "name": "Resources", "item": "https://www.freequest.ai/resources/"}, {"@type": "ListItem", "position": 3, "name": "Writing rules an agent can follow", "item": "https://www.freequest.ai/resources/writing-rules-for-ai-agents/"}]}, {"@type": "Article", "headline": "Writing business rules an AI agent can follow", "description": "How to write business rules that AI agents apply correctly: the anatomy of a rule, before-and-after examples, exceptions, conflicts between rules, and how to keep rules current.", "dateModified": "2026-12-17", "inLanguage": "en", "mainEntityOfPage": "https://www.freequest.ai/resources/writing-rules-for-ai-agents/", "author": {"@id": "https://www.freequest.ai/#org"}, "publisher": {"@type": "Organization", "@id": "https://www.freequest.ai/#org", "name": "Freequest AI", "url": "https://www.freequest.ai/", "logo": "https://www.freequest.ai/logo.png", "description": "Freequest AI builds your company's AI brain: one governed memory of your rules, records and know-how, connected to the systems you already run. Your teams ask it, your AI agents work from it, your experts sign off."}}]}</script>
+<meta name="theme-color" content="#070A09">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/InstrumentSans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=2467a721bf">
+<script>document.documentElement.classList.add('js')</script>
+<noscript><style>.lp[hidden],.run[hidden]{display:grid!important}.run[hidden]{display:block!important}.layers__tabs,.runs__tabs,.chips,.pause,.ex__act,.map__more,.ctl,.filters,.gl-tools{display:none!important}.layers__panels{display:grid;gap:12px}</style></noscript>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" id="top"><div class="wrap top__in"><a class="brand" href="../../" aria-label="Freequest AI, home"><svg class="brand__mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.7" transform="rotate(-18 16 16)"><ellipse cx="16" cy="16" rx="13.6" ry="12.4"/><ellipse cx="17.3" cy="15.2" rx="8.7" ry="7.6"/><ellipse cx="18.5" cy="14.5" rx="4.1" ry="3.3"/></g><circle cx="18.2" cy="13.7" r="1.6" fill="currentColor"/></svg><span class="brand__name">Freequest<span class="brand__ai">AI</span></span></a><nav class="nav" id="nav" aria-label="Main"><ul class="nav__list"><li class="nav__item has-menu"><button class="nav__btn" type="button" aria-expanded="false" aria-controls="m-platform">Platform</button><div class="mega" id="m-platform"><div class="wrap mega__in"><a class="mega__lead" href="../../platform/"><b>How the brain is built</b><span>Four layers, installed in your environment and run with your teams.</span></a><ul class="mega__list"><li><a href="../../platform/memory/"><b><i class="sy sy--brain" aria-hidden="true"></i>Memory</b><span>What your company knows</span></a></li><li><a href="../../platform/skills/"><b><i class="sy sy--agent" aria-hidden="true"></i>Skills</b><span>How your work gets done</span></a></li><li><a href="../../platform/connectors/"><b><i class="sy sy--sys" aria-hidden="true"></i>Connectors</b><span>Where your work lives</span></a></li><li><a href="../../platform/control/"><b><i class="sy sy--person" aria-hidden="true"></i>Control</b><span>Who decides</span></a></li><li><a href="../../platform/security/"><b><i class="sy sy--route" aria-hidden="true"></i>Security and data</b><span>Where your data goes, and who sees it</span></a></li></ul></div></div></li><li class="nav__item has-menu"><button class="nav__btn" type="button" aria-expanded="false" aria-controls="m-solutions">Solutions</button><div class="mega" id="m-solutions"><div class="wrap mega__in"><a class="mega__lead" href="../../use-cases/"><b>Use case library</b><span>Every example, by function and by industry.</span></a><ul class="mega__list"><li><a href="../../solutions/sales/"><b>Sales</b><span>Quotes, tenders, deals</span></a></li><li><a href="../../solutions/operations/"><b>Operations</b><span>Orders, suppliers, quality</span></a></li><li><a href="../../solutions/finance/"><b>Finance</b><span>Close, payables, credit, billing</span></a></li><li><a href="../../solutions/people/"><b>People</b><span>Onboarding, policies, hiring</span></a></li><li><a href="../../solutions/support/"><b>Support</b><span>Tickets, claims, field service</span></a></li><li><a href="../../solutions/leadership/"><b>Leadership</b><span>Briefs, reviews, decisions</span></a></li></ul></div></div></li><li class="nav__item"><a class="nav__link" href="../../method/">Method</a></li><li class="nav__item"><a class="nav__link" href="../../pricing/">Pricing</a></li><li class="nav__item has-menu is-current"><button class="nav__btn" type="button" aria-expanded="false" aria-controls="m-resources">Resources</button><div class="mega" id="m-resources"><div class="wrap mega__in"><a class="mega__lead" href="../"><b>All resources</b><span>Guides for leaders who want AI to do real work.</span></a><ul class="mega__list"><li><a href="../what-is-a-company-brain/"><b>What is a company brain?</b><span>Guide</span></a></li><li><a href="../choosing-your-first-process/"><b>Choosing your first process</b><span>Guide, with a self-check</span></a></li><li><a href="./" aria-current="page"><b>Writing rules an agent can follow</b><span>Guide</span></a></li><li><a href="../human-approval-by-design/"><b>Human approval by design</b><span>Guide</span></a></li><li><a href="../connecting-systems-with-mcp/"><b>Connecting your systems with MCP</b><span>Guide</span></a></li><li><a href="../measuring-the-gain/"><b>Measuring the gain</b><span>Guide</span></a></li><li><a href="../compare/"><b>Compare approaches</b><span>Brain, search, chatbots, automation</span></a></li><li><a href="../glossary/"><b>Glossary</b><span>The words, in plain language</span></a></li><li><a href="../../questions/"><b>Questions</b><span>What leaders ask us</span></a></li></ul></div></div></li><li class="nav__item"><a class="nav__link" href="../../company/">Company</a></li></ul><a class="btn btn--solid btn--lg nav__cta" href="../../contact/">Talk to us</a></nav><a class="btn btn--solid top__cta" href="../../contact/">Talk to us</a><button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button></div></header>
+<main id="main">
+
+<section class="ph ph--text" aria-labelledby="h1">
+  <div class="wrap ph__in">
+    <div class="ph__text">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../">Resources</a></li><li aria-current="page">Writing rules an agent can follow</li></ol></nav>
+      <h1 class="d1 d1--page" id="h1">Writing business rules an AI agent can follow.</h1>
+      <p class="lede">Most rules were written for people who already knew the context. Agents do not. Here is how to write rules that both can apply the same way.</p>
+      <p class="byline">Guide, 3 min read. Updated December 17, 2026.</p>
+    </div>
+  </div>
+</section>
+<section class="sheet" style="border-top:0;padding-top:clamp(24px,3vw,40px)">
+  <div class="wrap guide">
+    <nav class="toc" aria-label="On this page"><p class="toc__h">On this page</p><ol><li><a href="#why">Why rules break when agents read them</a></li><li><a href="#anatomy">The anatomy of a good rule</a></li><li><a href="#pairs">Before and after</a></li><li><a href="#exceptions">Exceptions are routes, not loopholes</a></li><li><a href="#conflicts">When rules conflict</a></li><li><a href="#alive">Keeping rules alive</a></li></ol></nav>
+    <article class="prose">
+      <div class="keys"><p>In short</p><ul><li>One rule per entry: a condition, what happens, and who decides when it does not apply.</li><li>Write thresholds as numbers and scopes as lists. Vague words are where agents and people disagree.</li><li>Every rule has an owner, a review date and a source. A rule without an owner is not used.</li></ul></div>
+
+      <h2 id="why">Why rules break when agents read them</h2>
+      <p>A policy written for people relies on what they already know. &ldquo;Big discounts need approval&rdquo; works in a team where everyone knows what big means and who approves. An agent does not know, so it guesses, and a guess is exactly what you do not want.</p>
+      <p>Three things break most often: <strong>vague words</strong> such as big, urgent or key; <strong>hidden exceptions</strong> that everyone applies and nobody wrote down; and <strong>several versions</strong> of the same rule in different documents.</p>
+
+      <h2 id="anatomy">The anatomy of a good rule</h2>
+      <ul>
+        <li><strong>A condition</strong>: when the rule applies, with numbers where there are thresholds.</li>
+        <li><strong>An outcome</strong>: what must happen, or must not.</li>
+        <li><strong>A route for exceptions</strong>: who decides when the case falls outside the rule.</li>
+        <li><strong>A scope</strong>: which products, countries, customers or teams it covers.</li>
+        <li><strong>An owner</strong>: the person who can change it, and answers for it.</li>
+        <li><strong>A review date and a source</strong>: when it is checked again, and where it comes from.</li>
+      </ul>
+
+      <h2 id="pairs">Before and after</h2>
+      <div class="pair"><div><p class="pair__k">Before</p><p>Big discounts need approval.</p></div><div class="pair__good"><p class="pair__k">After</p><p>Renewal discounts above 12% need the sales director&rsquo;s approval. Applies to renewals, all product lines. Owner: head of sales operations.</p></div></div>
+      <div class="pair"><div><p class="pair__k">Before</p><p>Check that the supplier is compliant.</p></div><div class="pair__good"><p class="pair__k">After</p><p>A supplier can receive an order only if its quality and insurance certificates are valid on the order date. If either expires within 30 days, ask for the new one. Owner: quality manager.</p></div></div>
+      <div class="pair"><div><p class="pair__k">Before</p><p>Urgent tickets go first.</p></div><div class="pair__good"><p class="pair__k">After</p><p>A ticket is urgent when the customer&rsquo;s production is stopped, or when a key account reports it. Urgent tickets get a first reply within two hours. Owner: head of support.</p></div></div>
+      <p>In each case, the after version is longer, and easier: a person and an agent reading it reach the same decision.</p>
+
+      <h2 id="exceptions">Exceptions are routes, not loopholes</h2>
+      <p>Every rule meets cases it did not foresee. The worst outcome is an agent that quietly decides anyway. The best is an agent that recognizes the exception, stops, and sends the case to the person the rule names, with its reasons.</p>
+      <p>So write the route into the rule: <em>above this threshold, the sales director decides</em>. When the same exception keeps coming back, it is a sign that the rule needs a new line, and the owner is the one to write it.</p>
+
+      <h2 id="conflicts">When rules conflict</h2>
+      <p>Two rules will sometimes point in different directions: a margin floor set by finance and a key-account policy set by sales. Three practices keep this manageable.</p>
+      <ol><li><strong>Narrow scopes.</strong> A rule that says exactly what it covers conflicts less often.</li><li><strong>A named arbiter.</strong> When two owners&rsquo; rules collide, decide in advance who settles it.</li><li><strong>Stop and ask.</strong> An agent that finds two rules in conflict does not choose. It sends the case to a person, and the conflict is logged for the owners.</li></ol>
+
+      <h2 id="alive">Keeping rules alive</h2>
+      <p>Rules change: prices, thresholds, suppliers, regulations. A rule that is no longer true is worse than no rule, because agents will apply it with confidence.</p>
+      <ul><li><strong>Review dates</strong> bring each rule back to its owner on a schedule.</li><li><strong>Send-backs</strong> show where people keep correcting agents, often because a rule is out of date.</li><li><strong>Proposals</strong> from agents flag cases no rule covers. The owner accepts, rejects or rewrites.</li></ul>
+      <p>This is what the memory of a company brain is designed for. <a href="../../platform/memory/">See how memory works</a>.</p>
+    </article>
+  </div>
+</section>
+<section class="sheet sheet--plate" aria-labelledby="h-next">
+  <div class="wrap">
+    <h2 class="d2" id="h-next">Read next.</h2>
+    <ul class="cards cards--3"><li class="card"><a href="../../platform/memory/"><b>Memory</b><span>Rules, cases, decisions and know-how, each with an owner and a review date.</span></a></li><li class="card"><a href="../human-approval-by-design/"><span class="card__kind">Guide</span><b>Human approval by design</b><span>Where people must sign, how to keep approvals fast, and when an approval can be relaxed.</span></a></li><li class="card"><a href="../glossary/"><span class="card__kind">Reference</span><b>Glossary</b><span>The words of AI agents and company brains, explained in plain language.</span></a></li></ul>
+  </div>
+</section>
+
+</main>
+<section class="cta" aria-labelledby="h-cta"><canvas class="cta__canvas" data-backdrop="31" aria-hidden="true"></canvas><div class="wrap cta__in"><div><h2 class="d2" id="h-cta">Start with one process.</h2><p class="head__lede">Tell us about a process that costs your teams too much time. A conversation about one real case is the first step.</p></div><div class="cta__act"><a class="btn btn--solid btn--lg" href="../../contact/">Talk to us</a><a class="btn btn--line btn--lg" href="../../use-cases/">See the use cases</a></div></div></section>
+<footer class="foot"><div class="wrap"><div class="foot__top"><a class="brand" href="../../" aria-label="Freequest AI, home"><svg class="brand__mark" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.7" transform="rotate(-18 16 16)"><ellipse cx="16" cy="16" rx="13.6" ry="12.4"/><ellipse cx="17.3" cy="15.2" rx="8.7" ry="7.6"/><ellipse cx="18.5" cy="14.5" rx="4.1" ry="3.3"/></g><circle cx="18.2" cy="13.7" r="1.6" fill="currentColor"/></svg><span class="brand__name">Freequest<span class="brand__ai">AI</span></span></a><p class="foot__pitch">The AI brain of your company.</p><a class="btn btn--line" href="../../contact/">Talk to us</a></div><div class="foot__cols"><div class="foot__col"><p class="foot__h">Platform</p><ul><li><a href="../../platform/">How the brain is built</a></li><li><a href="../../platform/memory/">Memory</a></li><li><a href="../../platform/skills/">Skills</a></li><li><a href="../../platform/connectors/">Connectors</a></li><li><a href="../../platform/control/">Control</a></li><li><a href="../../platform/security/">Security and data</a></li></ul></div><div class="foot__col"><p class="foot__h">Solutions</p><ul><li><a href="../../use-cases/">Use case library</a></li><li><a href="../../solutions/sales/">Sales</a></li><li><a href="../../solutions/operations/">Operations</a></li><li><a href="../../solutions/finance/">Finance</a></li><li><a href="../../solutions/people/">People</a></li><li><a href="../../solutions/support/">Support</a></li><li><a href="../../solutions/leadership/">Leadership</a></li></ul></div><div class="foot__col"><p class="foot__h">Resources</p><ul><li><a href="../">All resources</a></li><li><a href="../what-is-a-company-brain/">What is a company brain?</a></li><li><a href="../choosing-your-first-process/">Choosing your first process</a></li><li><a href="./">Writing rules an agent can follow</a></li><li><a href="../human-approval-by-design/">Human approval by design</a></li><li><a href="../connecting-systems-with-mcp/">Connecting your systems with MCP</a></li><li><a href="../measuring-the-gain/">Measuring the gain</a></li><li><a href="../compare/">Compare approaches</a></li><li><a href="../glossary/">Glossary</a></li><li><a href="../../questions/">Questions</a></li></ul></div><div class="foot__col"><p class="foot__h">Company</p><ul><li><a href="../../method/">Method</a></li><li><a href="../../pricing/">Pricing</a></li><li><a href="../../company/">About Freequest AI</a></li><li><a href="../../contact/">Contact</a></li><li><a href="../../privacy.html">Privacy</a></li></ul></div></div><div class="foot__base"><p>Freequest AI is a brand of hey-hi.ai consulting ltd LLC. &copy; 2026 Freequest AI.</p><p>Product names are trademarks of their owners. Naming a product does not mean its owner endorses Freequest AI.</p><p><a href="mailto:hello@freequest.ai">hello@freequest.ai</a></p></div></div></footer>
+<script src="../../assets/site.js?v=7d404a0e2a" defer></script>
+
+</body>
+</html>

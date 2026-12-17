@@ -1,0 +1,33 @@
+{
+  "checked": "December 17, 2026",
+  "categories": [
+    {"id": "crm", "label": "CRM and sales"},
+    {"id": "erp", "label": "ERP and finance"},
+    {"id": "hr", "label": "HR"},
+    {"id": "support", "label": "Support and service"},
+    {"id": "work", "label": "Work, documents and chat"},
+    {"id": "data", "label": "Data platforms"}
+  ],
+  "items": [
+    {"name": "Salesforce", "cat": "crm", "what": "Hosted MCP servers for Salesforce records and business logic, under each user's permissions.", "status": "Generally available", "src": "https://developer.salesforce.com/blogs/2026/04/salesforce-hosted-mcp-servers-are-now-generally-available", "site": "Salesforce Developers"},
+    {"name": "HubSpot", "cat": "crm", "what": "Remote MCP server to read and write CRM records, within existing HubSpot permissions.", "status": "Generally available", "src": "https://developers.hubspot.com/changelog/remote-hubspot-mcp-server-is-now-generally-available", "site": "HubSpot Developers"},
+    {"name": "Microsoft Dynamics 365", "cat": "erp", "what": "MCP servers for finance and operations apps, Sales and Customer Service.", "status": "Generally available for Sales and Customer Service", "src": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/10/29/dynamics-365-cx-mcp-server-sales/", "site": "Microsoft Dynamics 365 blog"},
+    {"name": "Oracle NetSuite", "cat": "erp", "what": "NetSuite AI Connector Service, built on MCP, with role-based access.", "status": "Available", "src": "https://www.netsuite.com/portal/products/artificial-intelligence-ai/mcp-server.shtml", "site": "NetSuite"},
+    {"name": "SAP", "cat": "erp", "what": "MCP servers built in SAP Integration Suite from SAP APIs.", "status": "Built per company with SAP's own tools", "src": "https://developers.sap.com/tutorials/integration-suite-mcp-server/", "site": "SAP Developers"},
+    {"name": "QuickBooks Online", "cat": "erp", "what": "Open-source MCP server published by Intuit.", "status": "Open source, run in your environment", "src": "https://github.com/intuit/quickbooks-online-mcp-server", "site": "Intuit on GitHub"},
+    {"name": "Xero", "cat": "erp", "what": "Remote MCP server hosted by Xero, to read and write accounting data.", "status": "Generally available", "src": "https://devblog.xero.com/the-xero-remote-mcp-is-now-generally-available-06008f6ab2a7", "site": "Xero Developer blog"},
+    {"name": "Stripe", "cat": "erp", "what": "Stripe MCP server for payments, billing and reporting data.", "status": "Public preview", "src": "https://docs.stripe.com/mcp", "site": "Stripe Docs"},
+    {"name": "Workday", "cat": "hr", "what": "Workday MCP server with agent-ready tools for workforce, talent, payroll and financials. Each agent is registered in Workday first.", "status": "Available", "src": "https://developer.workday.com/documentation/GUID-949559e7-10c3-438a-abb2-e452c23d9da8-enHYPHENus/AgentReadyMCPTools", "site": "Workday Developer"},
+    {"name": "Zendesk", "cat": "support", "what": "Zendesk MCP server, connected through Zendesk Bridge.", "status": "Early access", "src": "https://support.zendesk.com/hc/en-us/articles/11400026079130-Connecting-external-AI-agents-to-Zendesk-EAP", "site": "Zendesk Help"},
+    {"name": "Intercom", "cat": "support", "what": "Hosted MCP server for conversations, contacts and help center articles.", "status": "Available for US and EU workspaces", "src": "https://developers.intercom.com/docs/guides/mcp", "site": "Intercom Developers"},
+    {"name": "ServiceNow", "cat": "support", "what": "MCP Server Console, and ready-made servers for IT service and operations management.", "status": "Generally available", "src": "https://www.servicenow.com/community/itsm-blog/servicenow-launches-out-of-the-box-mcp-servers-for-claude/ba-p/3596376", "site": "ServiceNow Community"},
+    {"name": "Microsoft 365", "cat": "work", "what": "Work IQ MCP, and Microsoft-hosted servers for Outlook, Teams and SharePoint.", "status": "Preview", "src": "https://learn.microsoft.com/en-us/microsoft-agent-365/tooling-servers-overview", "site": "Microsoft Learn"},
+    {"name": "Google Workspace", "cat": "work", "what": "Remote MCP servers for Gmail, Drive, Docs, Sheets, Calendar and Chat.", "status": "Generally available", "src": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace", "site": "Google Workspace blog"},
+    {"name": "Slack", "cat": "work", "what": "Slack MCP server to search, read and send messages, with admin approval of each client.", "status": "Generally available", "src": "https://slack.com/blog/news/mcp-real-time-search-api-now-available", "site": "Slack blog"},
+    {"name": "Notion", "cat": "work", "what": "Hosted Notion MCP server for pages and databases.", "status": "Available", "src": "https://developers.notion.com/guides/mcp/get-started-with-mcp", "site": "Notion Developers"},
+    {"name": "Atlassian Jira and Confluence", "cat": "work", "what": "Rovo MCP Server for Jira, Confluence and other Atlassian cloud apps.", "status": "Generally available", "src": "https://community.atlassian.com/forums/discussion/3186690/announcing-ga-of-the-atlassian-rovo-mcp-server", "site": "Atlassian Community"},
+    {"name": "Box", "cat": "work", "what": "Remote Box MCP server to search, read and extract data from files.", "status": "Generally available", "src": "https://developer.box.com/guides/box-mcp", "site": "Box Developer"},
+    {"name": "Snowflake", "cat": "data", "what": "Snowflake-managed MCP server for governed data, search and analytics.", "status": "Generally available", "src": "https://docs.snowflake.com/en/release-notes/2025/other/2025-11-04-cortex-agents-mcp", "site": "Snowflake Documentation"},
+    {"name": "Databricks", "cat": "data", "what": "Managed MCP servers for Unity Catalog data, search and Genie.", "status": "Public preview", "src": "https://docs.databricks.com/aws/en/agents/mcp-tools/managed-mcp", "site": "Databricks Documentation"}
+  ]
+}

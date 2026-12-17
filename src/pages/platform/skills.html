@@ -1,0 +1,97 @@
+<!--{"path": "/platform/skills/", "title": "Skills: how your work gets done", "crumb": "Skills", "crumbs": [["Platform", "/platform/"]], "section": "platform", "card": "Skills", "summary": "Your procedures, written so that agents can run them, and tested before use.", "description": "The skills layer of the Freequest AI brain: your procedures written so that AI agents can run them step by step, with what to read, what to produce, what to check and who signs."}-->
+<section class="ph" aria-labelledby="h1">
+  <div class="wrap ph__in">
+    <div class="ph__text">
+      <!--@crumbs-->
+      <h1 class="d1 d1--page" id="h1">Skills: your procedures, written so agents can run them.</h1>
+      <p class="lede">A skill says what to read, what to produce, what to check and who signs. Your people write it with us, in plain language, and it is tested on past cases before use.</p>
+      <div class="ph__cta"><a class="btn btn--solid btn--lg" href="/contact/">Talk to us</a><a class="btn btn--line btn--lg" href="#anatomy">Read a skill</a></div>
+    </div>
+    <figure class="ph__fig" aria-hidden="true"><canvas class="scene" data-kind="chain" data-seed="5" data-nodes="p:Process owner,b:Memory,a:quote-renewal,p:Account manager,s:CRM"></canvas></figure>
+  </div>
+</section>
+
+<section class="sheet" id="anatomy" aria-labelledby="h-anat">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="d2" id="h-anat">Anatomy of a skill.</h2>
+      <p class="head__lede">Short enough for the person who does the job to read, precise enough for an agent to follow.</p>
+    </div>
+    <div class="anat">
+      <div class="ex" aria-label="Example of a skill file">
+        <p class="tag">Example skill</p>
+<pre class="code"><code><b>skill</b>: quote-renewal
+<b>owner</b>: sales-operations
+<b>version</b>: 7 <i># approved by the owner on 2026-11-28</i>
+<b>reads</b>:
+  - crm.account
+  - crm.contract
+  - erp.price-list
+  - erp.orders
+  - memory.discount-rules
+<b>checks</b>:
+  - discount within memory.discount-rules
+  - margin above the floor for the line
+<b>produces</b>:
+  - draft quote, with last year's terms
+  - exceptions, each with its rule
+<b>approval</b>:
+  - account manager, always
+  - sales director, for each exception
+<b>writes</b>: crm.quote, after approval
+<b>tests</b>: 40 past renewals, signed by the owner</code></pre>
+      </div>
+      <ol class="anat__notes">
+        <li><b>A name and an owner</b><span>One skill for one recurring job, owned by the person responsible for that job.</span></li>
+        <li><b>What it reads</b><span>Records through connectors, and the memory entries that apply. Nothing else.</span></li>
+        <li><b>What it checks</b><span>The rules from memory. A case outside a rule becomes an exception, never a silent decision.</span></li>
+        <li><b>What it produces</b><span>A draft with its sources, and the list of exceptions.</span></li>
+        <li><b>Who approves</b><span>The people who sign, and when. Written in the skill, not left to habit.</span></li>
+        <li><b>What it writes</b><span>Only after approval, only where the skill says.</span></li>
+        <li><b>How it was tested</b><span>On past cases, compared with what your people did, and signed by the owner.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sheet sheet--plate" aria-labelledby="h-run">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="d2" id="h-run">The same skill, running.</h2>
+      <p class="head__lede">Each lane is an actor. Press Play, or step through the run.</p>
+    </div>
+    <!--@usecases ids="renewal-quote"-->
+  </div>
+</section>
+
+<section class="sheet" aria-labelledby="h-test">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="d2" id="h-test">Tested before use, and again after every change.</h2>
+      <p class="head__lede">A skill goes live when its owner has seen it work on your own past cases.</p>
+    </div>
+    <ol class="flow">
+      <li><h3>Pick past cases</h3><p>Real cases from your systems, including the difficult ones and the exceptions.</p></li>
+      <li><h3>Run the skill</h3><p>The agent works on them as if they were new, without seeing what was done.</p></li>
+      <li><h3>Compare</h3><p>Its output is set against what your people did. Every difference is explained.</p></li>
+      <li><h3>Sign</h3><p>The owner signs the results. When a model or a rule changes, the tests run again.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sheet sheet--plate" aria-labelledby="h-lib">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="d2" id="h-lib">A skill for each recurring job.</h2>
+      <p class="head__lede">Examples by function. Yours are written from how your teams actually work.</p>
+    </div>
+    <!--@skills-->
+  </div>
+</section>
+
+<section class="sheet" aria-labelledby="h-next">
+  <div class="wrap">
+    <h2 class="d2" id="h-next">Read next.</h2>
+    <!--@cards items="/platform/connectors/,/resources/choosing-your-first-process/,/use-cases/" cols="3"-->
+  </div>
+</section>

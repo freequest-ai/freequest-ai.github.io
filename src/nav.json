@@ -1,0 +1,31 @@
+[
+  {"key": "platform", "label": "Platform", "lead": {"href": "/platform/", "label": "How the brain is built", "desc": "Four layers, installed in your environment and run with your teams."}, "items": [
+    {"href": "/platform/memory/", "label": "Memory", "desc": "What your company knows", "sy": "brain"},
+    {"href": "/platform/skills/", "label": "Skills", "desc": "How your work gets done", "sy": "agent"},
+    {"href": "/platform/connectors/", "label": "Connectors", "desc": "Where your work lives", "sy": "sys"},
+    {"href": "/platform/control/", "label": "Control", "desc": "Who decides", "sy": "person"},
+    {"href": "/platform/security/", "label": "Security and data", "desc": "Where your data goes, and who sees it", "sy": "route"}
+  ]},
+  {"key": "solutions", "label": "Solutions", "lead": {"href": "/use-cases/", "label": "Use case library", "desc": "Every example, by function and by industry."}, "items": [
+    {"href": "/solutions/sales/", "label": "Sales", "desc": "Quotes, tenders, deals"},
+    {"href": "/solutions/operations/", "label": "Operations", "desc": "Orders, suppliers, quality"},
+    {"href": "/solutions/finance/", "label": "Finance", "desc": "Close, payables, credit, billing"},
+    {"href": "/solutions/people/", "label": "People", "desc": "Onboarding, policies, hiring"},
+    {"href": "/solutions/support/", "label": "Support", "desc": "Tickets, claims, field service"},
+    {"href": "/solutions/leadership/", "label": "Leadership", "desc": "Briefs, reviews, decisions"}
+  ]},
+  {"key": "method", "label": "Method", "href": "/method/"},
+  {"key": "pricing", "label": "Pricing", "href": "/pricing/"},
+  {"key": "resources", "label": "Resources", "lead": {"href": "/resources/", "label": "All resources", "desc": "Guides for leaders who want AI to do real work."}, "items": [
+    {"href": "/resources/what-is-a-company-brain/", "label": "What is a company brain?", "desc": "Guide"},
+    {"href": "/resources/choosing-your-first-process/", "label": "Choosing your first process", "desc": "Guide, with a self-check"},
+    {"href": "/resources/writing-rules-for-ai-agents/", "label": "Writing rules an agent can follow", "desc": "Guide"},
+    {"href": "/resources/human-approval-by-design/", "label": "Human approval by design", "desc": "Guide"},
+    {"href": "/resources/connecting-systems-with-mcp/", "label": "Connecting your systems with MCP", "desc": "Guide"},
+    {"href": "/resources/measuring-the-gain/", "label": "Measuring the gain", "desc": "Guide"},
+    {"href": "/resources/compare/", "label": "Compare approaches", "desc": "Brain, search, chatbots, automation"},
+    {"href": "/resources/glossary/", "label": "Glossary", "desc": "The words, in plain language"},
+    {"href": "/questions/", "label": "Questions", "desc": "What leaders ask us"}
+  ]},
+  {"key": "company", "label": "Company", "href": "/company/"}
+]

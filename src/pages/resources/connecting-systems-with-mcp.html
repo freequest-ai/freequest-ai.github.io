@@ -1,0 +1,67 @@
+<!--{"path": "/resources/connecting-systems-with-mcp/", "title": "Connecting your systems with MCP", "crumb": "Connecting systems with MCP", "crumbs": [["Resources", "/resources/"]], "section": "resources", "type": "guide", "order": 5, "updated": "2026-12-17", "kind": "Guide", "summary": "What the Model Context Protocol is, why it matters, and how to connect a system safely.", "description": "A guide for business and IT leaders to the Model Context Protocol (MCP): what it is, why it matters, how to connect a system safely, read-only first, and what to ask your software vendors."}-->
+<section class="ph ph--text" aria-labelledby="h1">
+  <div class="wrap ph__in">
+    <div class="ph__text">
+      <!--@crumbs-->
+      <h1 class="d1 d1--page" id="h1">Connecting your systems with MCP.</h1>
+      <p class="lede">An agent is only as useful as the systems it can reach. The Model Context Protocol is the open standard that now connects most of them.</p>
+      <p class="byline">Guide, <!--@readtime-->. Updated December 17, 2026.</p>
+    </div>
+  </div>
+</section>
+<section class="sheet" style="border-top:0;padding-top:clamp(24px,3vw,40px)">
+  <div class="wrap guide">
+    <!--@toc-->
+    <article class="prose">
+      <div class="keys"><p>In short</p><ul><li>MCP is an open standard for connecting AI applications to tools and data. One connector serves any assistant or agent that speaks it.</li><li>Many software vendors now publish their own MCP server. Where none exists, one can be built on the system&rsquo;s API.</li><li>Connect read-only first, with an account of its own, then switch on write actions one by one, each with its approval.</li></ul></div>
+
+      <h2 id="what">What MCP is</h2>
+      <p>The <strong>Model Context Protocol</strong> (MCP) is an open standard that defines how an AI application talks to an outside system. A system offers an <strong>MCP server</strong>, which lists what an agent may do there: the tools it can call, the data it can read. An AI application acts as the <strong>client</strong> and uses them.</p>
+      <p>The standard was published as open source in November 2024. Since December 2025, it has been governed by the Agentic AI Foundation, under the Linux Foundation. Its specification is public, at <a href="https://modelcontextprotocol.io/" rel="noopener">modelcontextprotocol.io</a>.</p>
+
+      <h2 id="why">Why it matters</h2>
+      <p>Before MCP, every pairing of an AI tool and a system needed its own integration. Change the model or the assistant, and the integrations had to be rebuilt.</p>
+      <ul>
+        <li><strong>One connector, any client.</strong> A connector built on MCP serves the assistant your people use and the agents that work in the background.</li>
+        <li><strong>Vendors maintain their own.</strong> When a vendor publishes an MCP server, it follows its own product&rsquo;s changes.</li>
+        <li><strong>No lock-in.</strong> Your connectors are not tied to one AI vendor, so you can change models without rebuilding them.</li>
+      </ul>
+
+      <h2 id="safely">Connecting a system safely</h2>
+      <ol>
+        <li><strong>An account of its own.</strong> The connector uses a service account, not a person&rsquo;s login, so its access can be set, reviewed and revoked on its own.</li>
+        <li><strong>The narrowest access.</strong> Only the objects and fields the process needs. A connector for late orders does not need payroll.</li>
+        <li><strong>Read-only first.</strong> Agents read for weeks before they write anything, while the team checks what they would have done.</li>
+        <li><strong>Write actions one by one.</strong> Each write action is switched on separately, with its approval and its log. <a href="/resources/human-approval-by-design/">How approval works</a>.</li>
+        <li><strong>Reviewed by your IT team.</strong> Your IT and security teams approve each connector before it goes live, and can switch it off at any time.</li>
+      </ol>
+
+      <h2 id="vendors">What to ask your vendors</h2>
+      <ul>
+        <li>Do you publish an MCP server, and is it generally available, in preview or in early access?</li>
+        <li>Which objects and actions does it cover, and can access be limited to some of them?</li>
+        <li>Is it hosted by you, or run in our own environment?</li>
+        <li>Is its use included in our license, or priced separately?</li>
+        <li>How are its actions logged on your side?</li>
+      </ul>
+      <p>For the systems most companies run, we keep a list of vendors that publish their own server, with the source for each. <a href="/platform/connectors/#named">See the list</a>.</p>
+
+      <h2 id="none">When there is no server</h2>
+      <p>Many systems, especially older or in-house ones, have no MCP server. That rarely stops a process.</p>
+      <ul>
+        <li><strong>An API.</strong> If the system has one, an MCP server can be built on it, with the same rules of access and logging.</li>
+        <li><strong>A database view.</strong> A read-only view, agreed with your IT team, gives agents what they need to read.</li>
+        <li><strong>Files.</strong> Exports on a schedule can serve while a better link is built.</li>
+      </ul>
+
+      <h2 id="limits">What MCP does not do</h2>
+      <p>MCP connects. It does not decide what an agent should do, which rules apply, or who approves. Those come from the memory, the skills and the control layer of the brain. A well-connected agent without them is fast, and wrong. <a href="/platform/">See how the four layers fit</a>.</p>
+    </article>
+  </div>
+</section>
+<section class="sheet sheet--plate" aria-labelledby="h-next">
+  <div class="wrap">
+    <h2 class="d2" id="h-next">Read next.</h2>
+    <!--@cards items="/platform/connectors/,/platform/security/,/resources/glossary/" cols="3"-->
+  </div>
+</section>

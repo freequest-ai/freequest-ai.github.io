@@ -1,46 +1,12 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{title}}</title>
-<!--@HEAD_PREVIEW-->
-<meta name="description" content="{{description}}">
-<!--@HEAD_SEO-->
-<meta name="theme-color" content="#070A09">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon.png" sizes="48x48" type="image/png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<style>
-/*@STYLE*/
-</style>
-<noscript><style>.lp[hidden],.run[hidden]{display:grid!important}.run[hidden]{display:block!important}.layers__tabs,.runs__tabs,.chips,.pause,.ex__act,.map__more{display:none!important}.layers__panels{display:grid;gap:12px}</style></noscript>
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-
-<header class="top" id="top">
-  <div class="wrap top__in">
-    <a class="brand" href="#top" aria-label="{{brandFull}}, back to top">
-      <svg class="brand__mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.7" transform="rotate(-18 16 16)"><ellipse cx="16" cy="16" rx="13.6" ry="12.4"/><ellipse cx="17.3" cy="15.2" rx="8.7" ry="7.6"/><ellipse cx="18.5" cy="14.5" rx="4.1" ry="3.3"/></g><circle cx="18.2" cy="13.7" r="1.6" fill="currentColor"/></svg>
-      <span class="brand__name">{{brand}}<span class="brand__ai">AI</span></span>
-    </a>
-    <nav class="nav" id="nav" aria-label="Sections">
-      <a href="#brain">The brain</a>
-      <a href="#work">At work</a>
-      <a href="#method">Method</a>
-      <a href="#enablement">Enablement</a>
-      <a href="#ownership">Ownership</a>
-      <a href="#questions">Questions</a>
-      <a class="nav__cta" href="#contact">Talk to us</a>
-    </nav>
-    <a class="btn btn--solid top__cta" href="#contact">Talk to us</a>
-    <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-  </div>
-</header>
-
-<main id="main">
-
+<!--{
+ "path": "/",
+ "title": "The AI brain of your company",
+ "head_title": "Freequest AI | The AI brain of your company",
+ "description": "Freequest AI builds your company's AI brain: one governed memory of your rules, records and know-how, connected to the systems you already run. Your teams ask it, your AI agents work from it, your experts sign off.",
+ "card": "Home",
+ "cta": false,
+ "body_class": "page-home"
+}-->
 <!-- ===================== Hero ===================== -->
 <section class="hero" aria-labelledby="h-hero">
   <div class="wrap hero__in">
@@ -244,6 +210,7 @@
       <li><h3>Readable by your experts</h3><p>Every rule and every skill is written in plain language, so the people who own it can check it.</p></li>
       <li><h3>In your environment</h3><p>Installed in the tools and the cloud you have approved.</p></li>
     </ul>
+    <p class="more"><a href="/platform/">Explore the platform, layer by layer</a></p>
   </div>
 </section>
 
@@ -414,12 +381,13 @@
         <li class="lo lo--person"><b>Sign</b><span>Person</span></li>
       </ol>
     </div>
+    <p class="more"><a href="/use-cases/">See all <!--@count what="usecases"--> use cases, by function and by industry</a></p>
   </div>
 </section>
 
 <!-- ===================== Method ===================== -->
 <section class="sheet sheet--paper" id="method" aria-labelledby="h-method">
-  <canvas class="paper__canvas" id="paper-canvas" aria-hidden="true"></canvas>
+  <canvas class="paper__canvas" data-backdrop="7" aria-hidden="true"></canvas>
   <div class="wrap">
     <div class="head">
       <h2 class="d2" id="h-method">Four steps, from one process to a company that runs on its brain.</h2>
@@ -469,6 +437,7 @@
       <p>Start with one process, on the systems you already have. You only commit to the step in progress.</p>
       <a class="btn btn--ink" href="#contact">Talk to us</a>
     </div>
+    <p class="more"><a href="/method/">The method in detail</a> &emsp; <a href="/pricing/">How pricing works</a></p>
   </div>
 </section>
 
@@ -528,6 +497,7 @@
       <li><h3>Your data stays put</h3><p>It stays in the tools you have approved and is not used to train AI models.</p></li>
       <li><h3>Free to leave</h3><p>If you stop, your data, your rules and your brain stay with you.</p></li>
     </ul>
+    <p class="more"><a href="/platform/security/">Security and data</a> &emsp; <a href="/platform/control/">How control works</a></p>
   </div>
 </section>
 
@@ -537,54 +507,16 @@
     <div class="split__head">
       <h2 class="d2" id="h-questions">Questions leaders ask.</h2>
     </div>
-    <div class="faq">
-      <details>
-        <summary>Is {{brand}} a product or a service?</summary>
-        <p>Both, and we say which is which. The brain is a system installed in your environment, built with our kit of connectors, agent templates and methods. A {{brand}} team installs it, proves it on a real process and operates it with you. There are no licenses to buy from us and nothing to install by yourself.</p>
-      </details>
-      <details>
-        <summary>Do we need to replace our software?</summary>
-        <p>No. We start with one process, on the systems you already have. Agents connect to your ERP, your CRM and your tools through connectors. We use standard ones where they exist and build the others.</p>
-      </details>
-      <details>
-        <summary>Which AI models does the brain use?</summary>
-        <p>The ones that fit your cases and your policies. The brain is not tied to a vendor, so you can change models as they improve without rebuilding your knowledge.</p>
-      </details>
-      <details>
-        <summary>Can agents write into our systems?</summary>
-        <p>They read first. Any write to a system, and anything sent to a customer, goes through a person&rsquo;s approval.</p>
-      </details>
-      <details>
-        <summary>Will this replace our people?</summary>
-        <p>It changes what they spend their time on. Agents produce a first version with its sources. Your experts review it, correct it and sign it, and they keep the decisions that carry risk.</p>
-      </details>
-      <details>
-        <summary>How is this different from enterprise search, or a chatbot on our documents?</summary>
-        <p>Search finds documents and leaves the work to you. The brain holds checked rules and skills, each with an owner and a review date, and agents use them to do the work inside your systems, under your approval.</p>
-      </details>
-      <details>
-        <summary>What happens if we stop?</summary>
-        <p>Your data, your rules and your brain stay with you. The {{brand}} kit, meaning the connectors and the agent templates, is tied to the subscription.</p>
-      </details>
-      <details>
-        <summary>What does it cost?</summary>
-        <p>Each step has a fixed price, agreed before it starts. Operate is a monthly subscription, renewed while the gain is there. The price depends on the process, so we do not publish a price list.</p>
-      </details>
-      <details>
-        <summary>Where does our data go?</summary>
-        <p>It stays in the tools you have approved, and it is not used to train AI models.</p>
-      </details>
-      <details>
-        <summary>Where do we start?</summary>
-        <p>With a conversation about one real case: a customer file, a monthly close, a process that keeps getting stuck. We define the approach together, then propose a mapping at a fixed price.</p>
-      </details>
+    <div>
+      <!--@questions set="home"-->
+      <p class="more"><a href="/questions/">All <!--@count what="questions"--> questions</a></p>
     </div>
   </div>
 </section>
 
 <!-- ===================== Contact ===================== -->
 <section class="sheet sheet--contact" id="contact" aria-labelledby="h-contact">
-  <canvas class="contact__canvas" id="contact-canvas" aria-hidden="true"></canvas>
+  <canvas class="contact__canvas" data-backdrop="31" aria-hidden="true"></canvas>
   <div class="wrap split split--contact">
     <div class="split__head">
       <h2 class="d2" id="h-contact">Start with one process.</h2>
@@ -642,26 +574,3 @@
     </form>
   </div>
 </section>
-
-</main>
-
-<footer class="foot">
-  <div class="wrap foot__in">
-    <a class="brand" href="#top" aria-label="{{brandFull}}, back to top">
-      <svg class="brand__mark" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.7" transform="rotate(-18 16 16)"><ellipse cx="16" cy="16" rx="13.6" ry="12.4"/><ellipse cx="17.3" cy="15.2" rx="8.7" ry="7.6"/><ellipse cx="18.5" cy="14.5" rx="4.1" ry="3.3"/></g><circle cx="18.2" cy="13.7" r="1.6" fill="currentColor"/></svg>
-      <span class="brand__name">{{brand}}<span class="brand__ai">AI</span></span>
-    </a>
-    <p class="foot__legal">{{brandFull}} is a brand of {{legal}}. &copy; {{year}} {{brandFull}}.</p>
-    <nav class="foot__nav" aria-label="Legal">
-      <a href="privacy.html">Privacy</a>
-      <a href="mailto:{{email}}">{{email}}</a>
-    </nav>
-  </div>
-</footer>
-
-<script>
-/*@SCRIPT*/
-</script>
-<!--@BODY_PREVIEW-->
-</body>
-</html>

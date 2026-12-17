@@ -1,0 +1,49 @@
+{
+  "groups": [
+    {"id": "offer", "label": "The offer"},
+    {"id": "brain", "label": "The brain"},
+    {"id": "data", "label": "Data and security"},
+    {"id": "engagement", "label": "Engagement and pricing"},
+    {"id": "people", "label": "People and change"},
+    {"id": "after", "label": "After launch"}
+  ],
+  "home": ["product-or-service", "replace-software", "which-models", "agents-write", "replace-people", "vs-search", "if-we-stop", "cost", "where-data", "where-start"],
+  "items": [
+    {"id": "product-or-service", "group": "offer", "q": "Is {{brand}} a product or a service?", "a": "Both, and we say which is which. The brain is a system installed in your environment, built with our kit of connectors, agent templates and methods. A {{brand}} team installs it, proves it on a real process and operates it with you. There are no licenses to buy from us and nothing to install by yourself."},
+    {"id": "who-for", "group": "offer", "q": "Who is it for?", "a": "Companies of any size that want AI to do real work in their processes, not only answer questions. The person who calls us usually runs operations, finance, sales or a whole business unit."},
+    {"id": "industries", "group": "offer", "q": "Which industries do you work with?", "a": "Any. The brain is built from your own rules and systems, so the method is the same in manufacturing, distribution, services or software. The use case library shows examples across industries."},
+    {"id": "data-team", "group": "offer", "q": "Do we need a data team?", "a": "No. We work with the people who own the process, and with your IT team for access. If you have a data team, we work with them on the connection to your data platform."},
+    {"id": "need-from-us", "group": "offer", "q": "What do you need from us?", "a": "A sponsor, an owner for the process, a few hours of your experts\u2019 time, and read access to the systems involved."},
+    {"id": "where-start", "group": "offer", "q": "Where do we start?", "a": "With a conversation about one real case: a customer file, a monthly close, a process that keeps getting stuck. We define the approach together, then propose a mapping at a fixed price."},
+
+    {"id": "replace-software", "group": "brain", "q": "Do we need to replace our software?", "a": "No. We start with one process, on the systems you already have. Agents connect to your ERP, your CRM and your tools through connectors. We use standard ones where they exist and build the others."},
+    {"id": "which-models", "group": "brain", "q": "Which AI models does the brain use?", "a": "The ones that fit your cases and your policies. The brain is not tied to a vendor, so you can change models as they improve without rebuilding your knowledge."},
+    {"id": "agents-write", "group": "brain", "q": "Can agents write into our systems?", "a": "They read first. Any write to a system, and anything sent to a customer, goes through a person\u2019s approval."},
+    {"id": "vs-search", "group": "brain", "q": "How is this different from enterprise search, or a chatbot on our documents?", "a": "Search finds documents and leaves the work to you. The brain holds checked rules and skills, each with an owner and a review date, and agents use them to do the work inside your systems, under your approval."},
+    {"id": "what-skill", "group": "brain", "q": "What is a skill, exactly?", "a": "A written procedure an agent can run: what to read, what to produce, what to check and who signs. Your people write it with us in plain language, and it is tested on past cases before use."},
+    {"id": "memory-current", "group": "brain", "q": "How do you keep memory up to date?", "a": "Every entry has an owner and a review date. When an agent meets a case that memory does not cover, it proposes a new entry, and the owner approves or rejects it."},
+    {"id": "does-not-know", "group": "brain", "q": "What happens when the brain does not know?", "a": "It says so. An agent that cannot find a rule or a source stops and asks a person, and the gap is proposed as a new memory entry."},
+    {"id": "existing-tools", "group": "brain", "q": "Can our people use it from the tools they already have?", "a": "Yes. People ask from the tools they already use, such as chat, email or the screens of your CRM and ERP, wherever your setup allows it. There is no new application to learn."},
+
+    {"id": "where-data", "group": "data", "q": "Where does our data go?", "a": "It stays in the tools you have approved, and it is not used to train AI models."},
+    {"id": "training", "group": "data", "q": "Is our data used to train AI models?", "a": "No. Your knowledge lives in memory, readable and owned by your people. We set up model access so that what agents read is used for the task at hand, and not for training."},
+    {"id": "who-sees", "group": "data", "q": "Who at {{brand}} can see our data?", "a": "Only the people working on your engagement, with the access you grant them, for as long as the work requires. Their access is logged like an agent\u2019s."},
+    {"id": "agent-permissions", "group": "data", "q": "How are agents\u2019 permissions set?", "a": "Each agent gets a role with the narrowest access its job needs, usually read-only. Write access is granted action by action, and each write waits for a person\u2019s approval."},
+    {"id": "what-logged", "group": "data", "q": "What is logged?", "a": "Every question, every source read, every draft, every approval or send-back, and every write to a system, with who or what did it and when."},
+    {"id": "security-review", "group": "data", "q": "Can our security team review the setup?", "a": "Yes. Before work starts, we go through where each part runs, which accounts it uses and what it can reach, and we answer your security questionnaire."},
+
+    {"id": "cost", "group": "engagement", "q": "What does it cost?", "a": "Each step has a fixed price, agreed before it starts. Operate is a monthly subscription, renewed while the gain is there. The price depends on the process, so we do not publish a price list."},
+    {"id": "how-long", "group": "engagement", "q": "How long does each step take?", "a": "It depends on the process and the systems. Each step has a scope and an end date, agreed with its price before it starts."},
+    {"id": "not-worth-it", "group": "engagement", "q": "What if the mapping shows AI is not worth it?", "a": "Then we say so, and you stop there. The mapping is priced on its own, so you are not committed to building anything."},
+    {"id": "model-costs", "group": "engagement", "q": "Who pays for AI model usage?", "a": "Usually your company, through your own account with the model provider you choose, so usage stays visible and under your contracts. We agree on the setup during the mapping."},
+    {"id": "subscription", "group": "engagement", "q": "What does the subscription include?", "a": "Your brain and your agents kept current and extended each month: new AI models, new skills, new functions, the connectors, and a senior advisor alongside your leadership."},
+    {"id": "several-processes", "group": "engagement", "q": "Can we start with more than one process?", "a": "Yes, but we recommend proving one first. The first process builds the memory and the connectors that the next ones reuse."},
+
+    {"id": "replace-people", "group": "people", "q": "Will this replace our people?", "a": "It changes what they spend their time on. Agents produce a first version with its sources. Your experts review it, correct it and sign it, and they keep the decisions that carry risk."},
+    {"id": "adoption", "group": "people", "q": "How do you get people to use it?", "a": "By building it with them. The people who do the work write the skills and own the rules, team leads are trained first, and the monthly review shows what changed."},
+    {"id": "who-owns-rules", "group": "people", "q": "Who owns the rules?", "a": "Your people. Every rule and every skill has a named owner in your company, and only that owner can change it."},
+
+    {"id": "if-we-stop", "group": "after", "q": "What happens if we stop?", "a": "Your data, your rules and your brain stay with you. The {{brand}} kit, meaning the connectors and the agent templates, is tied to the subscription."},
+    {"id": "new-models", "group": "after", "q": "How do you handle new AI models?", "a": "In Operate, we test new models on your past cases and switch only when they do better on your work. The brain is not tied to one vendor."}
+  ]
+}
